@@ -548,8 +548,8 @@
             "logo": "/images/footer-mark.webp",
             "logoAlt": "Constriva Construction & Architecture",
             "tagline": "Delivering innovative construction and architecture solutions that create lasting value.",
-            "email": "support@example.com",
-            "phone": "+(084) 456-0789",
+            "email": "info@xyz.com",
+            "phone": "+1000-000-000",
             "social": [
               {
                 "name": "LinkedIn",
@@ -1872,20 +1872,20 @@
               {
                 "icon": "MapPin",
                 "title": "Our Address",
-                "linkText": "5609 E Sprague Ave, Spokane Valley, WA 99212, USA",
-                "href": "https://www.google.com/maps/search/?api=1&query=5609%20E%20Sprague%20Ave%2C%20Spokane%20Valley%2C%20WA%2099212%2C%20USA"
+                "linkText": "742 Oakridge Blvd, Suite 400, Austin, TX 78701, USA",
+                "href": "https://www.google.com/maps/search/?api=1&query=742%20Oakridge%20Blvd%2C%20Suite%20400%2C%20Austin%2C%20TX%2078701%2C%20USA"
               },
               {
                 "icon": "Phone",
                 "title": "Call Us",
-                "linkText": "+(084) 456-0789",
-                "href": "tel:+0844560789"
+                "linkText": "+1000-000-000",
+                "href": "tel:+1000000000"
               },
               {
                 "icon": "Mail",
                 "title": "Email Us",
-                "linkText": "support@example.com",
-                "href": "mailto:support@example.com"
+                "linkText": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
               }
             ],
             "form": {
@@ -1895,9 +1895,9 @@
               "lastNameLabel": "",
               "lastNamePlaceholder": "",
               "emailLabel": "Email Address *",
-              "emailPlaceholder": "support@example.com",
+              "emailPlaceholder": "info@xyz.com",
               "phoneLabel": "Phone *",
-              "phonePlaceholder": "+(084) 456-0789",
+              "phonePlaceholder": "+1000-000-000",
               "topicLabel": "Services *",
               "topicPlaceholder": "Select a Service",
               "topicOptions": [
