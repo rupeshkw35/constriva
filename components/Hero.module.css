@@ -1,0 +1,97 @@
+.hero {
+  margin: 3.3rem 1.55rem 0 1.93rem;
+  display: grid;
+  grid-template-columns: 34.55fr 36.45fr;
+  gap: 1.55rem;
+}
+.hero > span {
+  aspect-ratio: 646/552;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.intro {
+  margin-bottom: 3.3rem;
+  animation-duration: 0.65s;
+  color: #21230e;
+}
+.intro > div {
+  font-size: 0.76rem;
+  letter-spacing: 0.4em;
+  font-weight: 600;
+  gap: 0.9rem;
+  line-height: 1rem;
+}
+.intro > div:after {
+  width: 3.2rem;
+  background: #77745e;
+  height: 1px;
+}
+.intro h1 {
+  margin-top: 1.35rem;
+  font: 460 2.36rem/1.15 var(--display);
+  letter-spacing: -0.021em;
+}
+.intro em {
+  display: block;
+  color: #bf894b;
+  font-weight: 540;
+}
+.thumbs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.57rem;
+}
+.thumbs span {
+  aspect-ratio: 4/3;
+}
+.hero img {
+  transition: transform 0.9s;
+}
+.hero span:hover > img {
+  transform: scale(1.045);
+}
+@media (max-width: 760px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 2.3rem 5% 0;
+  }
+  .intro {
+    margin-bottom: 1.9rem;
+  }
+  .intro > div {
+    font-size: clamp(0.62rem, 2.2vw, 1rem);
+    letter-spacing: 0.29em;
+  }
+  .intro h1 {
+    font-size: 6.25vw;
+    line-height: 1.17;
+    letter-spacing: -0.03em;
+  }
+  .thumbs {
+    gap: 1rem;
+  }
+  .thumbs span {
+    aspect-ratio: 1.75;
+  }
+  .hero > span {
+    aspect-ratio: 1.2;
+  }
+}
+@media (min-width: 761px) {
+  .intro h1 {
+    letter-spacing: 0.005em;
+    font-weight: 440;
+  }
+  .intro em {
+    letter-spacing: 0.027em;
+    font-weight: 530;
+  }
+  .intro {
+    margin-bottom: 3.4rem;
+  }
+}

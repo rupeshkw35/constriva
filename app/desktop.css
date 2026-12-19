@@ -1,0 +1,1381 @@
+/* Desktop proportions follow the 1349px artboards. One rem spans 17.75px at that width. */
+@media (min-width: 761px) {
+  /* Shared desktop geometry */
+  body:has(.banner[data-compact="true"]) > header > * {
+    translate: 0 -0.5634rem;
+  }
+  .banner > div {
+    padding: 3.662rem 0 0 0.3944rem;
+  }
+  .banner h1 {
+    font-size: 4.1127rem;
+    font-weight: 730;
+    letter-spacing: -0.026em;
+  }
+  .banner nav {
+    letter-spacing: -0.02em;
+    gap: 0.5634rem;
+    font-weight: 730;
+    font-size: 0.7887rem;
+  }
+  .banner nav span {
+    gap: 0.5634rem;
+  }
+  .banner nav svg {
+    width: 0.6761rem;
+    stroke-width: 2.7;
+  }
+  .eyebrow {
+    color: #121608;
+  }
+  .heading h2 {
+    letter-spacing: -0.032em;
+  }
+  .heading p {
+    font-size: 1.3972rem;
+    letter-spacing: 0.002em;
+  }
+  .heading .eyebrow {
+    letter-spacing: 0.34em;
+  }
+  .eyebrow:after,
+  .center .eyebrow:before,
+  .line:after,
+  .lined:before,
+  .lined:after {
+    height: 0.1014rem;
+  }
+  .classic .heading h2 {
+    font-size: 4.1127rem;
+    letter-spacing: -0.027em;
+  }
+  .classic .heading p {
+    color: #34373a;
+  }
+  .warm {
+    background-color: #fcf8f6;
+  }
+  .icon {
+    mix-blend-mode: normal;
+  }
+  footer {
+    background: linear-gradient(117deg, #121607, #0d1305 42%, #0e1206);
+    font-weight: 405;
+  }
+  .footerGrid {
+    padding: 7.0986rem 2.8169rem 2.8169rem;
+    grid-template-columns: 19.662rem 14.1408rem 16.507rem 1fr;
+    min-height: 25.0141rem;
+  }
+  .footerGrid > div + div {
+    margin-top: 0.507rem;
+    min-height: 14.5352rem;
+    padding-left: 2.4225rem;
+    border-color: #d0a465;
+  }
+  .footerGrid > div:nth-child(2) {
+    padding-left: 2.1408rem;
+  }
+  .footerGrid > div:first-child a img {
+    width: 17.0704rem;
+  }
+  .footerGrid p {
+    margin: 1.0141rem 0 1.8592rem 0.1127rem;
+    font-size: 1rem;
+    line-height: 1.3521rem;
+    letter-spacing: 0.008em;
+  }
+  .footerGrid h3 {
+    font-size: 1.3803rem;
+    line-height: 1.2958rem;
+    letter-spacing: 0.012em;
+  }
+  .footerGrid h3:after {
+    margin: 0.6197rem 0 0.9014rem 0;
+    height: 0.2254rem;
+    background: #e9bd78;
+  }
+  .footerGrid a {
+    line-height: 1.8028rem;
+    gap: 0.6761rem;
+  }
+  .footerGrid svg {
+    stroke-width: 3.2;
+    width: 1.0141rem;
+  }
+  .copyright {
+    height: 4.6197rem;
+    padding-bottom: 0.8451rem;
+    border-top: 2px solid #deb972;
+    gap: 1.5211rem;
+    font-size: 0.9577rem;
+    letter-spacing: 0.002em;
+  }
+  .copyright:first-letter {
+    font-size: 1.2394rem;
+  }
+  .copyright:after {
+    background: #deb972;
+    height: 0.1127rem;
+  }
+  /* Brand strip and company introduction */
+  .brands {
+    padding: 8.6761rem 0 8.169rem;
+  }
+  .brands .eyebrow {
+    font-weight: 490;
+    letter-spacing: 0.221em;
+  }
+  .brands > div {
+    margin-top: 3.0423rem;
+    display: grid;
+    grid-template-columns: 218fr 233fr 241fr 219fr 223fr 215fr;
+  }
+  .brands .picture {
+    height: 5.6338rem;
+  }
+  .about {
+    padding-inline: 1.6901rem;
+    grid-template-columns: 18.5352rem 1fr 27.1549rem;
+    grid-template-rows: 19.2113rem 24.2817rem;
+    column-gap: 2.2535rem;
+  }
+  .banner + .about {
+    margin-top: 5.4648rem;
+  }
+  .aboutIntro {
+    padding-left: 1.5775rem;
+  }
+  .about h2 {
+    font-weight: 500;
+    letter-spacing: -0.027em;
+  }
+  .about .textLink {
+    margin-top: 1.9718rem;
+  }
+  .storyText {
+    font: 440 0.9831rem/1.3972rem var(--body);
+    letter-spacing: -0.013em;
+    padding-top: 0;
+  }
+  .storyText a {
+    margin-top: 4.0563rem;
+    gap: 1.1268rem;
+    padding-right: 0.5634rem;
+    font-weight: 550;
+  }
+  .storyText strong {
+    padding: 0.3944rem 1.0704rem;
+  }
+  .builders {
+    height: 22.8169rem;
+  }
+  .story svg {
+    width: 3.6056rem;
+    height: 3.6056rem;
+    background: #bf9460;
+  }
+  .homeAbout + .process {
+    margin-top: 12.4507rem;
+    padding-top: 3.8873rem;
+  }
+  .process {
+    padding: 3.662rem 2.4225rem 0 2.7042rem;
+    min-height: 50.4789rem;
+    background:
+      repeating-linear-gradient(90deg, transparent 0 19.0423rem, #ece5df 19.0423rem 19.1549rem)
+        center,
+      #f8f5f2;
+  }
+  .process .eyebrow {
+    font-weight: 670;
+  }
+  .process h2 {
+    margin-top: 1.1831rem;
+    font-size: 3.4366rem;
+  }
+  .steps {
+    gap: 0.8451rem;
+    grid-template-columns: 301fr 304fr 304fr 307fr;
+    margin-top: 4rem;
+  }
+  .steps article {
+    padding: 1.5775rem 1.3521rem 2.1408rem 1.9155rem;
+    min-height: 21.8028rem;
+  }
+  .steps article:nth-child(even) {
+    margin-top: 4.3944rem;
+    min-height: 21.4085rem;
+    padding-inline: 1.8028rem 0.9577rem;
+  }
+  .steps article:nth-child(3) {
+    min-height: 22.6479rem;
+  }
+  .steps article:nth-child(4) {
+    margin-top: 4.5634rem;
+  }
+  .steps h3 {
+    margin: 0.507rem 0 0.6197rem;
+    font-size: 2rem;
+    translate: 0 0.169rem;
+  }
+  .steps p {
+    line-height: 1.4648rem;
+    letter-spacing: -0.013em;
+    font-weight: 405;
+    translate: 0 0.2817rem;
+  }
+  .steps span {
+    font-size: 3.7746rem;
+  }
+  .steps p:after {
+    margin-top: 1.4085rem;
+  }
+  .showcase {
+    padding: 3.3803rem 0.9577rem 0;
+  }
+  .showTitle {
+    min-height: 8.8451rem;
+    margin: 0 1.2394rem 1.3521rem 2.9859rem;
+  }
+  .showTitle h2 {
+    font-family: var(--body);
+    font-size: 1.9155rem;
+    font-weight: 750;
+    letter-spacing: -0.026em;
+  }
+  .showTitle a {
+    font-size: 7.7183rem;
+    letter-spacing: -0.032em;
+    translate: 0 0.45rem;
+    background-position: center 46%;
+    filter: saturate(0.65);
+    -webkit-text-stroke: 0.1127rem #33361a;
+  }
+  .showGrid {
+    grid-template-columns: 33.8028rem 1fr;
+    gap: 1.0704rem;
+  }
+  .showMedia {
+    height: 56.0563rem;
+  }
+  .showMedia > div {
+    padding: 4rem 2.8732rem 2.4789rem;
+  }
+  .showInfo {
+    padding: 4.2817rem 1.5775rem 4.2817rem 2.3099rem;
+  }
+  .showInfo h2 {
+    font: 710 3.7183rem/4.3944rem var(--body);
+    letter-spacing: -0.028em;
+  }
+  .showInfo h2 em {
+    color: #c9a070;
+  }
+  .showInfo p {
+    font: 470 1.662rem/2.4789rem var(--body);
+    letter-spacing: -0.012em;
+  }
+  .serviceList {
+    padding: 4.338rem 4.2254rem 4.5634rem 4.2254rem;
+    background: linear-gradient(115deg, #303315, #2c2f14, #313515);
+  }
+  .serviceList h3 {
+    font: 700 2.4789rem/2.7042rem var(--body);
+    letter-spacing: -0.02em;
+    gap: 1.1831rem;
+  }
+  .serviceList .picture {
+    margin: 1.6338rem 0 0.9014rem;
+    aspect-ratio: auto;
+    height: 14.7042rem;
+  }
+  .serviceList a:nth-child(2) .picture {
+    height: 14.1408rem;
+  }
+  .serviceList a:nth-child(3) .picture {
+    height: 14.0282rem;
+  }
+  .serviceList a:nth-child(4) .picture {
+    height: 13.5775rem;
+  }
+  .serviceList a:nth-child(5) .picture {
+    height: 13.6901rem;
+  }
+  .serviceList a:nth-child(6) .picture {
+    height: 14.5352rem;
+  }
+  .serviceList p {
+    white-space: pre-line;
+  }
+  .serviceList p,
+  .serviceList strong {
+    font-family: var(--body);
+    font-weight: 480;
+    font-size: 1.5211rem;
+    letter-spacing: -0.015em;
+    line-height: 2rem;
+  }
+  .serviceList strong {
+    font-weight: 730;
+    margin-top: 1.2394rem;
+  }
+  .serviceList a + a {
+    margin: 0;
+  }
+  .serviceList a {
+    min-height: 36.9577rem;
+  }
+  .serviceList a:nth-child(2) {
+    min-height: 35.7183rem;
+  }
+  .serviceList a:nth-child(3) {
+    min-height: 34.4225rem;
+  }
+  .serviceList a:nth-child(4) {
+    min-height: 32.169rem;
+  }
+  .serviceList a:nth-child(5) {
+    min-height: 34.7606rem;
+  }
+  .serviceList a:last-child {
+    min-height: 31.7183rem;
+  }
+  /* Project cards */
+  .projects {
+    padding: 4.2817rem 2.1408rem 8rem 2.1972rem;
+    color: #343310;
+  }
+  .projectTitle {
+    margin: 1.2394rem 0 3.0423rem;
+  }
+  .projectTitle h2 {
+    font-size: 3.831rem;
+    line-height: 4rem;
+    letter-spacing: -0.031em;
+  }
+  .projectTitle em {
+    color: #ce934e;
+  }
+  .projectGrid {
+    grid-template-columns: 410fr 402fr 405fr;
+    gap: 2.3099rem 1.5493rem;
+  }
+  .project {
+    aspect-ratio: auto;
+    height: 29.1268rem;
+  }
+  .project > div {
+    height: 3.0423rem;
+    inset: auto 0.9577rem 0.9014rem;
+    padding: 0 1.0704rem;
+    gap: 0.5634rem;
+    font-weight: 630;
+  }
+  .projects.featured {
+    padding: 8.9577rem 2.1408rem 0 2.2535rem;
+  }
+  .featured .projectTitle {
+    margin: 1.1831rem 0 3.4366rem 0.7324rem;
+  }
+  .featured .projectTitle h2 {
+    font-size: 3.5493rem;
+    line-height: 3.662rem;
+  }
+  .featured .project {
+    height: 29.3521rem;
+  }
+  .featured .project > div {
+    bottom: 0.9577rem;
+  }
+  .project .picture img,
+  .galleryGrid .picture img {
+    object-fit: fill;
+  }
+  /* Client reviews */
+  .reviews {
+    padding: 8.7887rem 0.6761rem 0;
+    color: #373415;
+  }
+  .reviews h2 {
+    font-size: 3.8028rem;
+    font-weight: 680;
+    line-height: 4.169rem;
+    margin: 1.8592rem 0 2.7606rem;
+    letter-spacing: -0.011em;
+    translate: 0 -0.1127rem;
+  }
+  .reviews .eyebrow {
+    color: #111;
+    letter-spacing: 0.32em;
+  }
+  .carousel {
+    gap: 1.1831rem;
+  }
+  .reviewGrid {
+    gap: 1.9155rem;
+  }
+  .reviewGrid article {
+    background: #fffefe;
+    padding: 1.4085rem 1.2394rem 1.8028rem 2.1972rem;
+  }
+  .reviews .reviewGrid p {
+    font: 495 1.2225rem/1.6451rem var(--body);
+    max-width: none;
+    margin: 0.8451rem -0.338rem 2.0282rem 0;
+    white-space: pre-line;
+    color: #111;
+    letter-spacing: -0.008em;
+  }
+  .reviewGrid p:after {
+    margin-top: 1.1831rem;
+  }
+  .reviewGrid article > div {
+    gap: 0.9014rem;
+    white-space: nowrap;
+    margin-left: -0.2254rem;
+  }
+  .reviewGrid small {
+    font-size: 0.8563rem;
+    font-weight: 460;
+  }
+  .reviewGrid .picture {
+    width: 4.169rem;
+    flex: none;
+  }
+  .reviewGrid .stars {
+    font-size: 0.7887rem;
+  }
+  .reviewGrid strong {
+    font-size: 1.0423rem;
+  }
+  .dots {
+    margin-top: 2.1408rem;
+  }
+  .banner + .reviews {
+    padding: 8.4507rem 1.6901rem 11.662rem 1.6901rem;
+  }
+  .banner + .reviews h2 {
+    font-size: 3.7183rem;
+    line-height: 4.0563rem;
+    margin: 1.8028rem 0 2.7606rem;
+  }
+  .banner + .reviews .reviewGrid p {
+    font-size: 1.1831rem;
+    line-height: 1.6056rem;
+  }
+  .banner + .reviews .reviewGrid article {
+    padding: 1.2394rem 1.3521rem 1.6338rem 1.9718rem;
+  }
+  .banner + .reviews .reviewGrid .picture {
+    width: 4rem;
+  }
+  .process + .reviews {
+    padding: 4.5634rem 0.6761rem 8.507rem 0.6761rem;
+  }
+  .mission + .reviews {
+    padding-bottom: 8.5634rem;
+  }
+  /* Blog cards */
+  .blog {
+    padding: 7.5493rem 3.0986rem 8.6197rem 3.662rem;
+  }
+  .blogTitle {
+    gap: 3.493rem;
+    margin: 0 0 5.6901rem;
+  }
+  .blogTitle h2 {
+    font-size: 3.5493rem;
+    letter-spacing: -0.031em;
+    line-height: 3.6056rem;
+    font-weight: 675;
+    color: #2d2d10;
+    translate: 0.2817rem 0.0563rem;
+  }
+  .blogTitle h2 em {
+    color: #b07940;
+  }
+  .blogTitle .eyebrow {
+    padding-top: 1.7465rem;
+  }
+  .blog.featured {
+    padding: 7.1549rem 3.2113rem 9.7465rem 3.5493rem;
+  }
+  .featured .blogTitle {
+    margin-bottom: 3.4366rem;
+  }
+  .posts {
+    grid-template-columns: 284fr 284fr 284fr 286fr;
+    gap: 2.4789rem 1.7127rem;
+    row-gap: 2.338rem;
+  }
+  .posts .picture {
+    height: 14.8732rem;
+    aspect-ratio: auto;
+  }
+  .posts h3 {
+    margin: 1.0704rem 0 1.2958rem 0.507rem;
+    font-size: 1.6451rem;
+    line-height: 1.9324rem;
+    font-weight: 650;
+    letter-spacing: -0.027em;
+    white-space: pre-line;
+    text-wrap: wrap;
+    translate: 0 -0.0563rem;
+  }
+  .posts .textLink {
+    font-size: 0.9746rem;
+    translate: 0 -0.169rem;
+  }
+  .posts .meta {
+    margin: 0 0 1.2958rem 0.5634rem;
+    gap: 0.3944rem;
+  }
+  /* Company pages */
+  .mission {
+    padding: 5.9718rem 1.1831rem 4.2254rem 2.4225rem;
+  }
+  .mission > div {
+    grid-template-columns: 33.8028rem 33.8028rem;
+  }
+  .mission > div + div {
+    margin-top: 9.9718rem;
+    grid-template-columns: 28.507rem 40.5634rem;
+  }
+  .mission > div + div > .picture {
+    aspect-ratio: 506/563;
+  }
+  .mission > div + div > div {
+    padding-top: 1.3521rem;
+  }
+  .mission h2 {
+    letter-spacing: -0.031em;
+  }
+  .mission p {
+    font-size: 1.3521rem;
+    letter-spacing: 0.002em;
+    line-height: 1.8592rem;
+  }
+  .mission strong {
+    font-weight: 600;
+    max-width: 8rem;
+  }
+  .mission .features > div {
+    max-width: 8.169rem;
+  }
+  .mission .features {
+    justify-content: space-between;
+  }
+  .mission .features > div + div:before {
+    left: -36%;
+  }
+  .mission > div + div .features > div + div:before {
+    left: -47%;
+  }
+  .mission > div + div strong {
+    font-size: 1.4085rem;
+  }
+  .mission > div + div .icon {
+    width: 4.9577rem;
+    height: 4.507rem;
+  }
+  .awards {
+    padding: 8.9577rem 2.5352rem 13.4085rem 2.5352rem;
+  }
+  .awards .heading {
+    min-height: 15.4366rem;
+  }
+  .awards .split {
+    margin: 0 0 3.2676rem 0;
+    gap: 3.493rem;
+  }
+  .awards .split > div {
+    padding-bottom: 1.8028rem;
+  }
+  .awards .split h2 {
+    font-size: 3.3803rem;
+    line-height: 3.7183rem;
+    letter-spacing: -0.032em;
+  }
+  .awards .meta {
+    font-weight: 510;
+  }
+  .awardGrid article {
+    background: #faf7f3;
+    min-height: 19.9437rem;
+  }
+  .awardGrid strong {
+    font-weight: 525;
+  }
+  .team {
+    padding: 8.6197rem 2.0845rem 6.4789rem 2.1408rem;
+  }
+  .team .heading {
+    min-height: 11.3803rem;
+  }
+  .team .heading h2,
+  .member .split h2 {
+    letter-spacing: -0.033em;
+    font-weight: 745;
+  }
+  .leader {
+    margin: 4.4507rem 0.2254rem 4.0563rem 0.2254rem;
+    grid-template-columns: 26.5915rem 1fr;
+    gap: 1.2958rem;
+    min-height: 20.338rem;
+  }
+  .leader > .picture {
+    aspect-ratio: 472/440;
+    mix-blend-mode: normal;
+    margin: -2.2254rem 0;
+  }
+  .leader > div {
+    max-width: 36.507rem;
+    padding-bottom: 1.2958rem;
+  }
+  .leader p {
+    font-size: 1.1493rem;
+    letter-spacing: -0.018em;
+  }
+  .teamGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.4085rem;
+    margin-top: 1.9718rem;
+  }
+  .teamGrid .picture {
+    aspect-ratio: 300/245;
+  }
+  .teamGrid h3 {
+    font-size: 1.5211rem;
+    letter-spacing: -0.011em;
+    translate: 0 -0.0563rem;
+  }
+  .team > .features {
+    min-height: 9.7465rem;
+    padding: 2.3099rem 0;
+  }
+  .team .features .icon {
+    width: 4.169rem;
+    height: 4.0563rem;
+  }
+  .team .features > div {
+    min-height: 4.6197rem;
+    gap: 0.9577rem;
+  }
+  .team .features strong {
+    font-size: 2.1972rem;
+  }
+  .member {
+    padding: 5.0704rem 1.8028rem 9.8028rem 1.9155rem;
+  }
+  .member .split {
+    grid-template-columns: 32.507rem 1fr;
+    gap: 0.9577rem;
+    margin: 1.2958rem 0 2.6479rem 0.2817rem;
+  }
+  .member .split > div {
+    padding-bottom: 1.1831rem;
+  }
+  .member .split p {
+    font-size: 1.1718rem;
+    letter-spacing: -0.013em;
+    line-height: 1.6732rem;
+  }
+  .member .split .features {
+    margin-top: 2.4789rem;
+    margin-left: -1.3521rem;
+  }
+  .member .split .features > div {
+    min-height: 8.507rem;
+  }
+  .member .split .icon {
+    height: 3.4366rem;
+    width: 3.9437rem;
+  }
+  .member .split .features p {
+    max-width: 6.9296rem;
+  }
+  .bio {
+    grid-template-columns: 47.6% 1fr;
+    padding-block: 2.1408rem;
+    min-height: 22.7606rem;
+  }
+  .bio .features {
+    padding-left: 3.7183rem;
+  }
+  .bio .features p {
+    font-size: 1.0141rem;
+    letter-spacing: -0.012em;
+  }
+  .member blockquote {
+    min-height: 12.1127rem;
+    padding-right: 14.8732rem;
+    background-size: 15.3803rem 11.8873rem;
+    font-size: 1.8366rem;
+  }
+  .member blockquote .icon {
+    width: 6.7042rem;
+    padding-right: 2.3099rem;
+  }
+  .why {
+    padding: 8.2254rem 1.6901rem 10.3662rem 1.6901rem;
+  }
+  .why .heading {
+    min-height: 16.6197rem;
+  }
+  .why .heading .eyebrow {
+    letter-spacing: 0.47em;
+    font-size: 1.3521rem;
+  }
+  .why .heading h2 {
+    letter-spacing: -0.035em;
+    margin-top: 1.9155rem;
+  }
+  .why .heading p {
+    margin-top: 0.9014rem;
+  }
+  .why .split {
+    margin: 3.3803rem 0 4rem 0.2254rem;
+    grid-template-columns: 29.0141rem 1fr;
+    gap: 2.1972rem;
+  }
+  .why .split .features {
+    grid-template-columns: 18.7042rem 1fr;
+    gap: 4rem 0.5634rem;
+  }
+  .why .split .features > div {
+    gap: 1.2958rem;
+    translate: 0.169rem -0.6761rem;
+  }
+  .why .split .features > div:nth-child(even) {
+    padding-left: 1.8028rem;
+  }
+  .why .split p {
+    font-size: 0.9746rem;
+    line-height: 1.4085rem;
+    letter-spacing: -0.035em;
+  }
+  .advantage {
+    min-height: 16.8451rem;
+    background: #faf6f2;
+  }
+  .advantage .icon {
+    width: 4.169rem;
+    height: 3.8873rem;
+    margin-bottom: 0.9577rem;
+  }
+  .partners {
+    padding: 7.3239rem 0 9.4085rem;
+  }
+  .partners .heading {
+    min-height: 16.0563rem;
+    margin: 0;
+  }
+  .partners .heading h2 {
+    font-size: 4.2254rem;
+    letter-spacing: -0.018em;
+    translate: 0 0.338rem;
+  }
+  .partners .heading p {
+    max-width: 51.8873rem;
+    font-size: 1.3859rem;
+    letter-spacing: -0.006em;
+    translate: 0 0.2817rem;
+  }
+  .partnerBg {
+    padding: 4.9577rem 1.7465rem 3.7746rem 1.9718rem;
+  }
+  .partnerBg .brands {
+    min-height: 17.9155rem;
+    padding: 2.1972rem 0.4507rem 3.8873rem;
+  }
+  .partnerBg .brands > div {
+    grid-template-columns: 210fr 211fr 232fr 194fr 221fr 199fr;
+    margin-top: 3.45rem;
+  }
+  .partnerBg .brands .picture {
+    height: 6.3099rem;
+  }
+  .partners .features {
+    min-height: 8.169rem;
+    padding: 2.0845rem 0;
+  }
+  .partners .split {
+    grid-template-columns: 35.2113rem 1fr;
+    gap: 2.1408rem;
+    padding: 2.5915rem 3.3803rem 0 1.6901rem;
+  }
+  .partners .split .picture {
+    aspect-ratio: 625/415;
+  }
+  .partners .split > div {
+    padding-bottom: 3.7183rem;
+  }
+  .partners .split h2 {
+    letter-spacing: -0.019em;
+  }
+  .partners .split p {
+    font-size: 1.1718rem;
+    max-width: 33.0141rem;
+    letter-spacing: -0.024em;
+    translate: 0 -0.169rem;
+  }
+  /* Service catalog and details */
+  .services {
+    padding: 8.3944rem 1.9155rem 11.7746rem;
+  }
+  .catalog {
+    margin: 0 0 0 1.5775rem;
+    grid-template-columns: 19.2676rem 47.0986rem;
+    gap: 1.8028rem;
+  }
+  .catalog a + a {
+    margin-top: 0;
+  }
+  .catalog a {
+    min-height: 30.3099rem;
+  }
+  .catalog a:first-child {
+    min-height: 37.1268rem;
+  }
+  .catalog a:nth-child(2) {
+    min-height: 30.5352rem;
+  }
+  .catalog a:nth-child(3) {
+    min-height: 30.3662rem;
+  }
+  .catalog a:nth-child(4) {
+    min-height: 28rem;
+  }
+  .catalog a:nth-child(5) {
+    min-height: 37.4085rem;
+  }
+  .catalog .picture {
+    aspect-ratio: 836/323;
+  }
+  .catalog a:first-child .picture {
+    aspect-ratio: 836/448;
+  }
+  .catalog a:nth-child(2) .picture {
+    aspect-ratio: 836/325;
+  }
+  .catalog a:nth-child(4) .picture {
+    aspect-ratio: 836/281;
+  }
+  .catalog a:nth-child(5) .picture {
+    aspect-ratio: 836/311;
+  }
+  .catalog h2 {
+    font-size: 2.7606rem;
+    line-height: 3.0986rem;
+    overflow-wrap: normal;
+    letter-spacing: -0.062em;
+  }
+  .catalog h2::first-line {
+    font-size: 2.94rem;
+    letter-spacing: -0.045em;
+  }
+  .catalog h2 em {
+    display: block;
+    white-space: pre-line;
+    color: #c58630;
+    letter-spacing: -0.048em;
+    font-size: 2.82rem;
+  }
+  .catalog h3 {
+    font-size: 1.9944rem;
+    letter-spacing: -0.034em;
+    margin: 1.1831rem 1.6901rem 0;
+    padding-bottom: 0.9577rem;
+  }
+  .catalog a > div {
+    margin: 1.0141rem 1.6901rem 0 1.6901rem;
+  }
+  .catalog a p {
+    font: 520 1.0761rem/1.6338rem var(--body);
+    letter-spacing: -0.031em;
+  }
+  .catalog strong {
+    padding-top: 0.2817rem;
+  }
+  .serviceCta {
+    min-height: 31.1549rem;
+    padding: 6.9859rem 0 5.1831rem;
+  }
+  .serviceCta:before {
+    background: linear-gradient(
+      90deg,
+      transparent 20%,
+      #312f1c66 27%,
+      #28271644 55%,
+      #302e1dfa 67%,
+      transparent 79%
+    );
+  }
+  .serviceCta h2 {
+    font-size: 3.662rem;
+    line-height: 3.831rem;
+    letter-spacing: -0.033em;
+    text-shadow: 0 0 0.2254rem #090900;
+    translate: 0.2254rem 0.2817rem;
+  }
+  .serviceCta em {
+    color: #efb974;
+  }
+  .serviceCta p {
+    font-weight: 420;
+    font-size: 1.2676rem;
+    letter-spacing: -0.014em;
+    margin: 1.1268rem auto 2.4225rem;
+    max-width: 33.6338rem;
+    line-height: 1.9155rem;
+  }
+  .serviceCta .button {
+    min-height: 3.3803rem;
+  }
+  .serviceDetail {
+    grid-template-columns: 19.0423rem 1fr;
+    gap: 2.0282rem;
+    padding: 8.1127rem 2.8169rem 13.4085rem 2.6479rem;
+  }
+  .serviceDetail .picture {
+    width: 49.3521rem;
+    aspect-ratio: 876/413;
+  }
+  .serviceDetail .picture:nth-of-type(2) {
+    width: 49.9718rem;
+    aspect-ratio: 887/334;
+    margin-left: -0.507rem;
+  }
+  .serviceDetail .eyebrow {
+    flex-direction: row-reverse;
+    margin-top: 1.9718rem;
+    justify-content: flex-end;
+    letter-spacing: 0.278em;
+  }
+  .serviceDetail .eyebrow:after {
+    width: 3.9437rem;
+  }
+  .serviceDetail h2 {
+    letter-spacing: -0.032em;
+  }
+  .serviceDetail article h2 + p {
+    font-weight: 440;
+    letter-spacing: -0.01em;
+  }
+  .serviceDetail nav a {
+    font-weight: 665;
+    border-radius: 0.2254rem;
+  }
+  .benefits,
+  .serviceDetail aside > div {
+    background-color: #faf1e9;
+  }
+  .benefits .icon {
+    width: 4rem;
+    height: 3.5493rem;
+  }
+  .timeline .icon {
+    width: 5.5211rem;
+    height: 5.5211rem;
+  }
+  .projectDetail {
+    padding: 5.4648rem 3.3239rem 13.4085rem 3.493rem;
+    gap: 3.0423rem;
+    grid-template-columns: 18.7042rem 1fr;
+  }
+  .projectDetail aside {
+    background-color: #f9f3ec;
+  }
+  .projectDetail article > div:not(.eyebrow),
+  .projectDetail article > p,
+  .projectDetail article > h2,
+  .projectDetail article > .eyebrow {
+    margin-left: 0.0563rem;
+  }
+  .projectDetail h2 {
+    letter-spacing: -0.031em;
+  }
+  .projectDetail h2 em {
+    color: #a37435;
+  }
+  .projectDetail ul {
+    margin: 1.8592rem 0 0;
+    column-gap: 2.3662rem;
+    min-height: 7.9437rem;
+  }
+  .projectDetail .picture {
+    margin: 1.1831rem 0 0 -1.1268rem;
+    aspect-ratio: 862/502;
+  }
+  .projectDetail .picture + .picture {
+    aspect-ratio: 862/471;
+    margin-top: 1.0704rem;
+  }
+  .gallery {
+    padding: 5.1268rem 1.7465rem 7.3803rem 1.6901rem;
+  }
+  .gallery .heading {
+    min-height: 13.6338rem;
+  }
+  .gallery h2 {
+    letter-spacing: -0.031em;
+    color: #2d2c10;
+  }
+  .gallery h2 em {
+    color: #b67530;
+  }
+  .filters {
+    margin: 0 0 2.9296rem;
+    min-height: 3.2676rem;
+  }
+  .filters button {
+    padding: 0.8451rem 1.2958rem;
+  }
+  .galleryGrid {
+    gap: 1.0704rem;
+    grid-template-columns: 311fr 304fr 306fr 309fr;
+    grid-template-rows: 17.0141rem 17.4085rem 17.8028rem;
+  }
+  .galleryGrid .picture {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .galleryGrid button:nth-child(n + 5) {
+    translate: 0 -0.0563rem;
+  }
+  .article {
+    padding: 6.7606rem 4.4507rem 9.3521rem 5.5211rem;
+    grid-template-columns: 41.9718rem 1fr;
+    gap: 2.9859rem;
+    color: #381c0f;
+  }
+  .article .picture {
+    width: 41.4085rem;
+    aspect-ratio: 735/294;
+  }
+  .article h2 {
+    font-size: 2.4507rem;
+  }
+  .article p,
+  .article ul {
+    line-height: 1.2113rem;
+    font-size: 0.7972rem;
+    letter-spacing: -0.025em;
+  }
+  .article ul {
+    padding-left: 1.1831rem;
+  }
+  .article li {
+    padding-left: 0.0563rem;
+    line-height: 1.2958rem;
+  }
+  .article aside .picture {
+    width: 6.7606rem;
+    height: 4.6197rem;
+  }
+  .article aside a {
+    font-size: 0.8676rem;
+    letter-spacing: -0.018em;
+    min-height: 6.3099rem;
+    padding: 0.6761rem 0;
+  }
+  .article aside h3 {
+    margin-bottom: 0.3944rem;
+  }
+  /* Contact, FAQ and privacy */
+  .contact {
+    padding: 6.8732rem 2.3662rem 7.7746rem 2.8169rem;
+    background-color: #fcf8f5;
+  }
+  .contact h2 {
+    font-size: 3.5775rem;
+    letter-spacing: -0.026em;
+    line-height: 4.0563rem;
+  }
+  .contact > p {
+    font-weight: 500;
+    font-size: 1.2394rem;
+    letter-spacing: -0.012em;
+  }
+  .channels {
+    margin: 2.2535rem 0 3.5493rem 0;
+  }
+  .contactGrid {
+    grid-template-columns: 32.7887rem 1fr;
+    gap: 3.4366rem;
+  }
+  .contactGrid .picture {
+    aspect-ratio: 582/515;
+  }
+  .map {
+    margin: 4.0563rem -0.7324rem 0 -0.9577rem;
+    aspect-ratio: 1287/534;
+    padding: 1.1831rem 1.2394rem;
+  }
+  .map > div {
+    min-height: 10.3662rem;
+    width: 16.6197rem;
+  }
+  .contact form {
+    gap: 1.5211rem 1.5775rem;
+  }
+  form label {
+    font-weight: 680;
+  }
+  form .button {
+    min-height: 3.2113rem;
+    font-weight: 620;
+  }
+  .enquiry {
+    padding: 10.4789rem 8.7887rem 10.9296rem 8.4507rem;
+  }
+  .enquiry .heading {
+    min-height: 14.5915rem;
+  }
+  .enquiry .heading h2 {
+    font-size: 4.169rem;
+    letter-spacing: -0.022em;
+  }
+  .enquiry .heading p {
+    max-width: 47.8873rem;
+    font-size: 1.2225rem;
+  }
+  .formPanel {
+    margin: 0;
+    padding: 1.5775rem 2.1408rem 1.7465rem 2.4789rem;
+  }
+  .formPanel h3 {
+    letter-spacing: -0.02em;
+  }
+  .formPanel .button {
+    min-width: 15.8873rem;
+  }
+  .enquiry .features {
+    margin-top: 4.8451rem;
+  }
+  .faq {
+    padding: 7.493rem 1.8028rem 6.1408rem 1.1831rem;
+    background: #fbf7f4;
+  }
+  .faq .heading {
+    min-height: 13.1268rem;
+  }
+  .faq .heading h2 {
+    font-size: 3.3944rem;
+    letter-spacing: -0.042em;
+    translate: 0.2817rem 0.2817rem;
+  }
+  .faq .split {
+    margin: 0;
+    grid-template-columns: 26.8169rem 1fr;
+    gap: 2.0845rem;
+  }
+  .faq .picture {
+    aspect-ratio: 476/584;
+    mix-blend-mode: normal;
+  }
+  .faq summary {
+    letter-spacing: -0.018em;
+    font-weight: 630;
+    padding: 0.8451rem 1.3521rem;
+  }
+  .faq details p {
+    font-size: 0.9803rem;
+    line-height: 1.4085rem;
+    letter-spacing: -0.016em;
+  }
+  .privacy {
+    padding: 5.1268rem 8.2817rem 4.507rem 8.4507rem;
+  }
+  .privacy .heading {
+    min-height: 15.2113rem;
+  }
+  .privacy .heading h2 {
+    font-size: 4.507rem;
+    letter-spacing: -0.02em;
+  }
+  .privacy .heading p {
+    font-size: 1.3239rem;
+    max-width: 54.5352rem;
+    margin-bottom: 0;
+    letter-spacing: -0.006em;
+    translate: 0 -0.3944rem;
+  }
+  .privacy article {
+    padding: 1.1268rem 0 1.0704rem;
+    min-height: 8.4507rem;
+  }
+  .privacy article + article {
+    border-top: 0.1127rem solid #dfdfdf;
+  }
+  .privacy article p {
+    font-size: 1.2845rem;
+    line-height: 1.7803rem;
+    letter-spacing: -0.016em;
+  }
+  .privacy h3 {
+    font-size: 1.9155rem;
+    letter-spacing: -0.026em;
+    margin-bottom: 0.338rem;
+  }
+
+  .about + .brands {
+    padding-bottom: 7.831rem;
+  }
+  .homeAbout {
+    margin-top: calc(3rem + 0.1127rem);
+  }
+  .featured + .reviews {
+    padding-top: 8.9014rem;
+  }
+  .blog:not(.featured) .blogTitle {
+    margin-bottom: 5.8592rem;
+  }
+  .blog:not(.featured) {
+    padding-bottom: 8.3662rem;
+  }
+  .blog:not(.featured) .posts > article:nth-child(4n + 2) {
+    translate: 0.0563rem;
+  }
+  .galleryGrid button:nth-child(n + 9) {
+    translate: none;
+  }
+  .galleryGrid:not(:has(button:nth-child(5))) {
+    grid-template-rows: 17.0141rem;
+  }
+  .member .split > .picture {
+    aspect-ratio: 577/651;
+  }
+  .projects.center .projectTitle {
+    margin-bottom: 3.1549rem;
+  }
+  .reasons {
+    margin-bottom: 2.5352rem;
+  }
+  .footerGrid > div:nth-child(4) {
+    padding-left: 2.5352rem;
+  }
+  .footerGrid > div:first-child a {
+    gap: 0;
+  }
+  .storyText p {
+    letter-spacing: 0.003em;
+    font-weight: 465;
+    translate: 0.0563rem 0.1127rem;
+  }
+  .steps article:first-child p {
+    padding-left: 0.2254rem;
+  }
+  .steps p,
+  .mission p,
+  .bio > div:first-child p,
+  .partners .split p,
+  .serviceDetail article h2 + p {
+    white-space: pre-line;
+  }
+  .posts article:nth-child(4n + 3) h3 {
+    white-space: pre-line;
+    letter-spacing: -0.04em;
+  }
+  .article .eyebrow:after,
+  .partners .split .eyebrow:after,
+  .faq .heading .eyebrow:before,
+  .faq .heading .eyebrow:after {
+    display: none;
+  }
+  .article article h3 {
+    translate: 0 -0.169rem;
+    letter-spacing: -0.015em;
+  }
+  .article article p,
+  .article article ul {
+    translate: 0 -0.1127rem;
+  }
+  .projectDetail article h2 {
+    letter-spacing: -0.042em;
+    translate: 0 -0.1127rem;
+  }
+  .projectDetail article p {
+    translate: 0 -0.2254rem;
+    letter-spacing: -0.025em;
+  }
+  .projects.center .eyebrow {
+    gap: 2.7042rem;
+  }
+  .member .split h2 {
+    letter-spacing: -0.019em;
+    translate: 0 0.2254rem;
+  }
+  .member .split h3,
+  .member .split > div > p {
+    translate: 0 0.169rem;
+  }
+  .bio > div:first-child p {
+    font-size: 1.1718rem;
+    line-height: 1.7465rem;
+    letter-spacing: -0.016em;
+  }
+  .bio > div:first-child {
+    padding-top: 0.2817rem;
+    padding-right: 2.1408rem;
+  }
+  .why .heading .eyebrow,
+  .privacy .heading .eyebrow,
+  .partners .heading .eyebrow,
+  .team .heading .eyebrow {
+    gap: 3.3239rem;
+  }
+  .why .split .features > div:nth-child(-n + 2) {
+    translate: 0.169rem -0.9577rem;
+  }
+  .why .split .features > div:nth-child(n + 5) {
+    translate: 0.169rem 0;
+  }
+  .team > .features > div {
+    translate: 0 -0.507rem;
+  }
+  .enquiry .features > div {
+    translate: 0.2254rem -0.6197rem;
+  }
+  .privacy article:nth-last-child(-n + 3) p {
+    letter-spacing: -0.005em;
+  }
+  .faq .heading p {
+    letter-spacing: -0.01em;
+    translate: 0.507rem 0.2817rem;
+  }
+  .mission > div:first-child h2 {
+    translate: -0.2254rem 0.3944rem;
+  }
+  .mission > div:first-child p {
+    letter-spacing: -0.008em;
+    translate: 0.0563rem 0.169rem;
+  }
+  .mission > div + div h2 {
+    translate: -0.2817rem -0.2817rem;
+  }
+  .mission > div + div p {
+    translate: 0 -1.0141rem;
+  }
+  .partnerBg .brands .eyebrow {
+    font-size: 1.4rem;
+    letter-spacing: 0.295em;
+    font-weight: 520;
+    line-height: 1.5rem;
+    translate: 0 0.21rem;
+  }
+  .catalog .eyebrow:after {
+    width: 3.831rem;
+  }
+  .timeline {
+    translate: 0 -0.507rem;
+  }
+  .steps article:nth-child(2) p {
+    margin-right: -0.5634rem;
+    letter-spacing: -0.021em;
+  }
+  .posts > article {
+    min-width: 0;
+  }
+}

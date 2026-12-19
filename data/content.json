@@ -1,0 +1,2205 @@
+{
+  "NexOilGas": {
+    "sections": {
+      "PageBanner": {
+        "variants": {
+          "AboutUsBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "About Us",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "About Us",
+                "href": "/about-us"
+              }
+            ],
+            "layout": {
+              "headerHeight": 116,
+              "bannerHeight": 460,
+              "compact": false
+            }
+          },
+          "MissionVisionBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Mission And Vision",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Mission And Vision",
+                "href": "/mission-vision"
+              }
+            ],
+            "layout": {
+              "headerHeight": 114,
+              "bannerHeight": 457,
+              "compact": false
+            }
+          },
+          "AwardsRecognitionBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Awards & Recognition",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Awards & Recognition",
+                "href": "/awards-recognition"
+              }
+            ],
+            "layout": {
+              "headerHeight": 117,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "WhyChooseUsBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Why Choose Us",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "/why-choose-us"
+              }
+            ],
+            "layout": {
+              "headerHeight": 115,
+              "bannerHeight": 458,
+              "compact": false
+            }
+          },
+          "OurTeamBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Our Team",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Our Team",
+                "href": "/our-team"
+              }
+            ],
+            "layout": {
+              "headerHeight": 115,
+              "bannerHeight": 460,
+              "compact": false
+            }
+          },
+          "TeamDetailBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Team Detail",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Team Detail",
+                "href": "/team-detail"
+              }
+            ],
+            "layout": {
+              "headerHeight": 114,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "OurServicesBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Our Services",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Our Services",
+                "href": "/our-services"
+              }
+            ],
+            "layout": {
+              "headerHeight": 111,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "ServicesDetailBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Services Detail",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Services Detail",
+                "href": "/services-detail"
+              }
+            ],
+            "layout": {
+              "headerHeight": 116,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "ProjectsBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Projects",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Projects",
+                "href": "/projects"
+              }
+            ],
+            "layout": {
+              "headerHeight": 115,
+              "bannerHeight": 457,
+              "compact": false
+            }
+          },
+          "ProjectsDetailBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Project Detail",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Project Detail",
+                "href": "/projects-detail"
+              }
+            ],
+            "layout": {
+              "headerHeight": 114,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "GalleryBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Gallery",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Gallery",
+                "href": "/gallery"
+              }
+            ],
+            "layout": {
+              "headerHeight": 115,
+              "bannerHeight": 458,
+              "compact": false
+            }
+          },
+          "TestimonialsBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Testimonials",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Testimonials",
+                "href": "/testimonials"
+              }
+            ],
+            "layout": {
+              "headerHeight": 115,
+              "bannerHeight": 457,
+              "compact": false
+            }
+          },
+          "FaqBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Faqs",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Faqs",
+                "href": "/faq"
+              }
+            ],
+            "layout": {
+              "headerHeight": 114,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "BlogBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Blogs",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Blogs",
+                "href": "/blog"
+              }
+            ],
+            "layout": {
+              "headerHeight": 114,
+              "bannerHeight": 459,
+              "compact": false
+            }
+          },
+          "BlogDetailBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Blogs Detail",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Blogs Detail",
+                "href": "/blog-detail"
+              }
+            ],
+            "layout": {
+              "headerHeight": 115,
+              "bannerHeight": 460,
+              "compact": true
+            }
+          },
+          "PartnersBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Our Partners",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Our Partners",
+                "href": "/partners"
+              }
+            ],
+            "layout": {
+              "headerHeight": 117,
+              "bannerHeight": 457,
+              "compact": true
+            }
+          },
+          "ContactUsBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Contact Us",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Contact Us",
+                "href": "/contact-us"
+              }
+            ],
+            "layout": {
+              "headerHeight": 114,
+              "bannerHeight": 459,
+              "compact": true
+            }
+          },
+          "PrivacyPolicyBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Privacy Policy",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Privacy Policy",
+                "href": "/privacy-policy"
+              }
+            ],
+            "layout": {
+              "headerHeight": 116,
+              "bannerHeight": 459,
+              "compact": true
+            }
+          },
+          "EnquireNowBanner": {
+            "backgroundImage": "/images/banner.webp",
+            "backgroundAlt": "Dark lounge with a leafy plant and sofa",
+            "eyebrow": "",
+            "headingPart1": "Enquire Now",
+            "headingPart2": "",
+            "description": "",
+            "breadcrumbs": [
+              {
+                "name": "Home",
+                "href": "/"
+              },
+              {
+                "name": "Enquire Now",
+                "href": "/enquire-now"
+              }
+            ],
+            "layout": {
+              "headerHeight": 117,
+              "bannerHeight": 457,
+              "compact": true
+            }
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "NexOilGasHeader1": {
+            "logo": "/images/header-mark.webp",
+            "logoAlt": "Constriva Construction & Architecture",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true
+              },
+              {
+                "name": "About us",
+                "href": "/about-us",
+                "active": false,
+                "children": [
+                  {
+                    "name": "Mission And Vision",
+                    "href": "/mission-vision"
+                  },
+                  {
+                    "name": "Awards & Recognition",
+                    "href": "/awards-recognition"
+                  },
+                  {
+                    "name": "Why Choose Us",
+                    "href": "/why-choose-us"
+                  },
+                  {
+                    "name": "Our Team",
+                    "href": "/our-team"
+                  },
+                  {
+                    "name": "Our Partners",
+                    "href": "/partners"
+                  },
+                  {
+                    "name": "Testimonials",
+                    "href": "/testimonials"
+                  }
+                ]
+              },
+              {
+                "name": "Services",
+                "href": "/our-services",
+                "active": false,
+                "children": [
+                  {
+                    "name": "Architectural Design",
+                    "href": "/our-services#pool"
+                  },
+                  {
+                    "name": "Construction Services",
+                    "href": "/our-services#site"
+                  },
+                  {
+                    "name": "Interior Design",
+                    "href": "/our-services#living"
+                  },
+                  {
+                    "name": "Renovation & Remodeling",
+                    "href": "/our-services#remodel"
+                  },
+                  {
+                    "name": "Landscape & Outdoor Design",
+                    "href": "/our-services#garden"
+                  }
+                ]
+              },
+              {
+                "name": "Projects",
+                "href": "/projects",
+                "active": false
+              },
+              {
+                "name": "Gallery",
+                "href": "/gallery",
+                "active": false
+              },
+              {
+                "name": "Faqs",
+                "href": "/faq",
+                "active": false
+              },
+              {
+                "name": "Blogs",
+                "href": "/blog",
+                "active": false
+              },
+              {
+                "name": "Contact Us",
+                "href": "/contact-us",
+                "active": false
+              }
+            ],
+            "button": "Enquire Now",
+            "buttonHref": "/enquire-now"
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NexOilGasFooter1": {
+            "logo": "/images/footer-mark.webp",
+            "logoAlt": "Constriva Construction & Architecture",
+            "tagline": "Delivering innovative construction and architecture solutions that create lasting value.",
+            "email": "support@example.com",
+            "phone": "+(084) 456-0789",
+            "social": [
+              {
+                "name": "LinkedIn",
+                "icon": "/images/social-0.webp",
+                "href": ""
+              },
+              {
+                "name": "Facebook",
+                "icon": "/images/social-1.webp",
+                "href": ""
+              },
+              {
+                "name": "Instagram",
+                "icon": "/images/social-2.webp",
+                "href": ""
+              },
+              {
+                "name": "YouTube",
+                "icon": "/images/social-3.webp",
+                "href": ""
+              }
+            ],
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "name": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "name": "About Us",
+                    "href": "/about-us"
+                  },
+                  {
+                    "name": "Services",
+                    "href": "/our-services"
+                  },
+                  {
+                    "name": "Projects",
+                    "href": "/projects"
+                  },
+                  {
+                    "name": "Blogs",
+                    "href": "/blog"
+                  },
+                  {
+                    "name": "Contact Us",
+                    "href": "/contact-us"
+                  }
+                ]
+              },
+              {
+                "title": "About Us",
+                "links": [
+                  {
+                    "name": "Why Choose Us",
+                    "href": "/why-choose-us"
+                  },
+                  {
+                    "name": "Vision and Mision",
+                    "href": "/mission-vision"
+                  },
+                  {
+                    "name": "Our Team",
+                    "href": "/our-team"
+                  },
+                  {
+                    "name": "Gallery",
+                    "href": "/gallery"
+                  },
+                  {
+                    "name": "Brands",
+                    "href": "/partners"
+                  }
+                ]
+              },
+              {
+                "title": "Information",
+                "links": [
+                  {
+                    "name": "Faqs",
+                    "href": "/faq"
+                  },
+                  {
+                    "name": "Privacy Policy",
+                    "href": "/privacy-policy"
+                  },
+                  {
+                    "name": "Terms and Conditions",
+                    "href": "/privacy-policy"
+                  },
+                  {
+                    "name": "Disclaimer",
+                    "href": "/privacy-policy"
+                  }
+                ]
+              }
+            ],
+            "cta": {
+              "heading": "Enquire Now",
+              "buttonText": "Enquire Now",
+              "buttonHref": "/enquire-now",
+              "linkText": "Contact Us",
+              "linkHref": "/contact-us"
+            },
+            "bottomBar": {
+              "copyright": "© 2026 Constriva. All Rights Reserved.",
+              "links": []
+            }
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "NexOilGasHero1": {
+            "backgroundImage": "/images/villa.webp",
+            "backgroundAlt": "Modern villa with a stone facade and timber screens",
+            "headingLine1": "Spaces that inspire — built with",
+            "headingLine2": "precision, design and purpose.",
+            "subtitle": "Construction & Architecture",
+            "ctaText": "",
+            "ctaHref": "",
+            "scrollLabel": "",
+            "scrollTarget": "#about",
+            "quickContactHref": "/contact-us",
+            "quickContactLabel": "Contact Us"
+          }
+        }
+      },
+      "Brands": {
+        "variants": {
+          "NexOilGasBrands1": {
+            "eyebrow": "Trusted by leading brands",
+            "href": "/partners",
+            "items": [
+              {
+                "image": "/images/altura.webp",
+                "imageAlt": "Altura Developers"
+              },
+              {
+                "image": "/images/velmont.webp",
+                "imageAlt": "Velmont Realty"
+              },
+              {
+                "image": "/images/orbix.webp",
+                "imageAlt": "Orbix Infrastructure"
+              },
+              {
+                "image": "/images/provex.webp",
+                "imageAlt": "Provex Construction"
+              },
+              {
+                "image": "/images/trident.webp",
+                "imageAlt": "Trident Builders"
+              },
+              {
+                "image": "/images/nexfield.webp",
+                "imageAlt": "Nexfield Properties"
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NexOilGasAbout1": {
+            "backgroundImage": "",
+            "backgroundAlt": "",
+            "eyebrow": "About Us",
+            "headingLine1": "Building spaces that",
+            "headingLine2": "stand the test of time.",
+            "description": "CONSTRIVA is a construction and architecture\nfirm dedicated to creating functional, aesthetic,\nand enduring spaces. We bring together\ninnovative design, engineering expertise and\nquality construction to turn ideas into reality.\n\nWith a client-focused approach, we deliver\nresidential, commercial, and institutional\nprojects that are thoughtfully planned,\nprecisely executed and built for long-term value.",
+            "ctaText": "Learn More",
+            "ctaHref": "/about-us",
+            "primaryImage": "/images/story.webp",
+            "primaryImageAlt": "Cantilevered villa at dusk",
+            "secondaryImage": "/images/builders.webp",
+            "secondaryImageAlt": "Construction team reviewing plans",
+            "label": "Our Story",
+            "icon": "/images/tower.webp",
+            "award": "Awarded\nConstruction Excellence",
+            "awardHref": "/awards-recognition",
+            "since": "Since\n2014",
+            "storyHref": "/mission-vision"
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "NexOilGasProcess1": {
+            "eyebrow": "Our Process",
+            "headingLine1": "A Structured Process",
+            "headingLine2": "for",
+            "accent": "Exceptional Spaces.",
+            "items": [
+              {
+                "icon": "/images/plan.webp",
+                "title": "Consult &\nPlan",
+                "description": "Understand your goals,\nbudget and requirements\nto create a clear project\nroadmap."
+              },
+              {
+                "icon": "/images/optimize.webp",
+                "title": "Design &\nOptimize",
+                "description": "Transform ideas into functional,\naesthetic and efficient designs\ntailored to your space."
+              },
+              {
+                "icon": "/images/build.webp",
+                "title": "Build &\nExecute",
+                "description": "Bring the design to life with quality construction, expert supervision and timely delivery."
+              },
+              {
+                "icon": "/images/handover.webp",
+                "title": "Handover &\nSupport",
+                "description": "Deliver a ready-to-use space\nwith complete handover and\nreliable post-project support."
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "NexOilGasServices1": {
+            "eyebrow": "Our Services",
+            "headingPart1": "Explore Our Comprehensive",
+            "headingPart2": "Construction\n& Architecture",
+            "headingPart3": "Services",
+            "description": "From concept to completion, we deliver end-to-end construction and architectural solutions tailored to your needs.",
+            "learnMoreText": "View Details",
+            "items": [
+              {
+                "slug": "pool",
+                "category": "Our Service",
+                "title": "Architectural Design",
+                "shortDescription": "Innovative and functional architectural designs that bring your vision to life.",
+                "image": "/images/pool.webp",
+                "imageAlt": "Architectural Design",
+                "href": "/services-detail",
+                "details": {
+                  "subtitle": "Architectural Design",
+                  "overview": "Innovative and functional architectural designs that bring your vision to life.",
+                  "ctaText": "Contact Us",
+                  "ctaHref": "/contact-us",
+                  "backText": "Our Services",
+                  "duration": "",
+                  "availability": "",
+                  "highlightsTitle": "",
+                  "highlights": [],
+                  "inclusionsTitle": "",
+                  "inclusions": []
+                }
+              },
+              {
+                "slug": "site",
+                "category": "Our Service",
+                "title": "Construction Services",
+                "shortDescription": "End-to-end construction with quality, safety, and timely delivery.",
+                "image": "/images/site.webp",
+                "imageAlt": "Construction Services",
+                "href": "/services-detail",
+                "details": {
+                  "subtitle": "Construction Services",
+                  "overview": "End-to-end construction with quality, safety, and timely delivery.",
+                  "ctaText": "Contact Us",
+                  "ctaHref": "/contact-us",
+                  "backText": "Our Services",
+                  "duration": "",
+                  "availability": "",
+                  "highlightsTitle": "",
+                  "highlights": [],
+                  "inclusionsTitle": "",
+                  "inclusions": []
+                }
+              },
+              {
+                "slug": "living",
+                "category": "Our Service",
+                "title": "Interior Design",
+                "shortDescription": "Stylish, functional, and personalized interior spaces for homes and businesses.",
+                "image": "/images/living.webp",
+                "imageAlt": "Interior Design",
+                "href": "/services-detail",
+                "details": {
+                  "subtitle": "Interior Design",
+                  "overview": "Stylish, functional, and personalized interior spaces for homes and businesses.",
+                  "ctaText": "Contact Us",
+                  "ctaHref": "/contact-us",
+                  "backText": "Our Services",
+                  "duration": "",
+                  "availability": "",
+                  "highlightsTitle": "",
+                  "highlights": [],
+                  "inclusionsTitle": "",
+                  "inclusions": []
+                }
+              },
+              {
+                "slug": "remodel",
+                "category": "Our Service",
+                "title": "Renovation & Remodeling",
+                "shortDescription": "Transform and upgrade existing spaces with modern design and improved functionality.",
+                "image": "/images/remodel.webp",
+                "imageAlt": "Renovation & Remodeling",
+                "href": "/services-detail",
+                "details": {
+                  "subtitle": "Renovation & Remodeling",
+                  "overview": "Transform and upgrade existing spaces with modern design and improved functionality.",
+                  "ctaText": "Contact Us",
+                  "ctaHref": "/contact-us",
+                  "backText": "Our Services",
+                  "duration": "",
+                  "availability": "",
+                  "highlightsTitle": "",
+                  "highlights": [],
+                  "inclusionsTitle": "",
+                  "inclusions": []
+                }
+              },
+              {
+                "slug": "garden",
+                "category": "Our Service",
+                "title": "Landscape & Outdoor Design",
+                "shortDescription": "Beautiful and sustainable outdoor spaces that enhance the overall property value.",
+                "image": "/images/garden.webp",
+                "imageAlt": "Landscape & Outdoor Design",
+                "href": "/services-detail",
+                "details": {
+                  "subtitle": "Landscape & Outdoor Design",
+                  "overview": "Beautiful and sustainable outdoor spaces that enhance the overall property value.",
+                  "ctaText": "Contact Us",
+                  "ctaHref": "/contact-us",
+                  "backText": "Our Services",
+                  "duration": "",
+                  "availability": "",
+                  "highlightsTitle": "",
+                  "highlights": [],
+                  "inclusionsTitle": "",
+                  "inclusions": []
+                }
+              }
+            ],
+            "cta": {
+              "headingLine1": "Build, Design &",
+              "headingLine2": "Create",
+              "accent": "with Us",
+              "description": "Partner with a trusted construction and architecture team to bring your ideas to life.",
+              "images": [
+                "/images/ctaLeft.webp",
+                "/images/ctaRoof.webp",
+                "/images/ctaRight.webp",
+                "/images/ctaFloor.webp",
+                "/images/ctaShade.webp",
+                "/images/ctaWall.webp"
+              ],
+              "button": "Contact Us",
+              "href": "/contact-us"
+            },
+            "href": "/our-services"
+          }
+        }
+      },
+      "Showcase": {
+        "variants": {
+          "NexOilGasShowcase1": {
+            "title": "Services",
+            "image": "/images/showcase.webp",
+            "imageAlt": "Modern residence with timber screens",
+            "backgroundImage": "/images/sketch.webp",
+            "brand": "Constriva",
+            "headingLine1": "End-to-End Solutions for",
+            "headingLine2": "Modern Spaces.",
+            "description": "From architectural design to final construction, we deliver reliable, innovative and sustainable solutions tailored to your needs.",
+            "items": [
+              {
+                "title": "Architectural\nDesign",
+                "description": "Conceptual to detailed architectural\ndesigns that blend functionality, aesthetics\nand sustainability.",
+                "image": "/images/drawing.webp",
+                "imageAlt": "Architectural Design",
+                "icon": "/images/architect-icon.webp",
+                "featuredImage": "/images/showcase.webp",
+                "href": "/services-detail"
+              },
+              {
+                "title": "Construction\nServices",
+                "description": "End-to-end construction solutions with\na focus on quality, safety and timely\ndelivery.",
+                "image": "/images/construction.webp",
+                "imageAlt": "Construction Services",
+                "icon": "/images/construction-icon.webp",
+                "featuredImage": "/images/site.webp",
+                "href": "/services-detail"
+              },
+              {
+                "title": "Renovation &\nRemodeling",
+                "description": "Transform and upgrade existing spaces\nwith creative, cost-effective renovation\nsolutions.",
+                "image": "/images/remodeling.webp",
+                "imageAlt": "Renovation & Remodeling",
+                "icon": "/images/helmet-icon.webp",
+                "featuredImage": "/images/lounge.webp",
+                "href": "/services-detail"
+              },
+              {
+                "title": "Interior\nFit-Out",
+                "description": "Functional and stylish interior solutions\ntailored to your space, purpose and brand.",
+                "image": "/images/fit-out.webp",
+                "imageAlt": "Interior Fit-Out",
+                "icon": "/images/interior-icon.webp",
+                "featuredImage": "/images/living.webp",
+                "href": "/services-detail"
+              },
+              {
+                "title": "Project\nManagement",
+                "description": "Complete project oversight to ensure\nquality, cost control and on-time\ncompletion.",
+                "image": "/images/management.webp",
+                "imageAlt": "Project Management",
+                "icon": "/images/project-icon.webp",
+                "featuredImage": "/images/builders.webp",
+                "href": "/services-detail"
+              },
+              {
+                "title": "Sustainable\nBuilding",
+                "description": "Eco-friendly construction practices\nthat create efficient, durable and\nresponsible spaces.",
+                "image": "/images/sustainable.webp",
+                "imageAlt": "Sustainable Building",
+                "icon": "/images/leaf-icon.webp",
+                "featuredImage": "/images/garden.webp",
+                "href": "/services-detail"
+              }
+            ]
+          }
+        }
+      },
+      "ServiceDetail": {
+        "variants": {
+          "NexOilGasServiceDetail1": {
+            "selected": "remodel",
+            "helpTitle": "Need Help\nWith Your Project?",
+            "help": "Our team is here to guide you at every step.",
+            "icon": "/images/help.webp",
+            "image": "/images/lounge.webp",
+            "imageAlt": "Open-plan living room",
+            "secondaryImage": "/images/island.webp",
+            "secondaryImageAlt": "Remodeled kitchen island",
+            "headingPart1": "Renovation &",
+            "headingPart2": "Remodeling",
+            "description": "Transform your existing space into a modern, functional, and beautiful environment.\nOur renovation and remodeling services are designed to enhance comfort, improve\nfunctionality, and add long-term value to your property.",
+            "features": [
+              {
+                "icon": "/images/home.webp",
+                "title": "Space Upgrades"
+              },
+              {
+                "icon": "/images/modern.webp",
+                "title": "Modern Designs"
+              },
+              {
+                "icon": "/images/quality.webp",
+                "title": "Quality Execution"
+              },
+              {
+                "icon": "/images/value.webp",
+                "title": "Long-Term Value"
+              }
+            ],
+            "why": "Why Choose Us For",
+            "accent": "Renovation?",
+            "intro": "We combine skilled craftsmanship, thoughtful design, and high-quality materials to deliver renovations that are stylish, durable, and tailored to your needs.",
+            "items": [
+              {
+                "icon": "/images/personalized.webp",
+                "title": "Personalized Designs",
+                "description": "Renovation plans tailored to your style and requirements."
+              },
+              {
+                "icon": "/images/skilled.webp",
+                "title": "Experienced Team",
+                "description": "Skilled professionals with a proven track record."
+              },
+              {
+                "icon": "/images/reliable.webp",
+                "title": "Quality Materials",
+                "description": "Durable and reliable materials for long-lasting results."
+              },
+              {
+                "icon": "/images/ontime.webp",
+                "title": "On-Time Completion",
+                "description": "Efficient planning and timely delivery, every time."
+              }
+            ],
+            "process": "Our Renovation",
+            "processAccent": "Process",
+            "processIntro": "A simple and transparent process to give your space a new life.",
+            "steps": [
+              {
+                "icon": "/images/chat.webp",
+                "title": "Consultation",
+                "description": "Understand your needs and vision."
+              },
+              {
+                "icon": "/images/blueprint.webp",
+                "title": "Design & Plan",
+                "description": "Create a practical and aesthetic plan."
+              },
+              {
+                "icon": "/images/work.webp",
+                "title": "Renovation Work",
+                "description": "Execute with quality and precision."
+              },
+              {
+                "icon": "/images/check.webp",
+                "title": "Final Handover",
+                "description": "Deliver a refreshed, ready-to-use space."
+              }
+            ]
+          }
+        }
+      },
+      "Projects": {
+        "variants": {
+          "NexOilGasProjects1": {
+            "eyebrow": "Our Projects",
+            "headingPart1": "Signature Projects",
+            "headingPart2": "Built with Purpose.",
+            "viewAllText": "View All Projects",
+            "viewAllHref": "/projects",
+            "items": [
+              {
+                "slug": "surrey",
+                "title": "Surrey, UK",
+                "date": "2026",
+                "image": "/images/surrey.webp",
+                "imageAlt": "Surrey, UK",
+                "href": "/projects-detail",
+                "listImage": "/images/surrey-project.webp"
+              },
+              {
+                "slug": "miami",
+                "title": "Miami, USA",
+                "date": "2024",
+                "image": "/images/miami.webp",
+                "imageAlt": "Miami, USA",
+                "href": "/projects-detail",
+                "listImage": "/images/miami-project.webp"
+              },
+              {
+                "slug": "paris",
+                "title": "Paris, France",
+                "date": "2025",
+                "image": "/images/paris.webp",
+                "imageAlt": "Paris, France",
+                "href": "/projects-detail",
+                "listImage": "/images/paris-project.webp"
+              }
+            ],
+            "rows": 2
+          }
+        }
+      },
+      "ProjectDetail": {
+        "variants": {
+          "NexOilGasProjectDetail1": {
+            "eyebrow": "Project Overview",
+            "items": [
+              {
+                "icon": "/images/type.webp",
+                "title": "Project Type",
+                "description": "Residential Villa"
+              },
+              {
+                "icon": "/images/location.webp",
+                "title": "Location",
+                "description": "Surrey, UK"
+              },
+              {
+                "icon": "/images/area.webp",
+                "title": "Built Area",
+                "description": "2,100 sq ft"
+              },
+              {
+                "icon": "/images/budget.webp",
+                "title": "Project Budget",
+                "description": "$72,000"
+              },
+              {
+                "icon": "/images/completion.webp",
+                "title": "Completion",
+                "description": "Jun 2026"
+              }
+            ],
+            "headingPart1": "Contemporary Villa With",
+            "headingPart2": "Open Living & Garden Deck",
+            "description": "A modern residential villa featuring a spacious open-plan living area that seamlessly connects to a landscaped garden deck, creating a perfect blend of indoor comfort and outdoor living.",
+            "sections": [
+              {
+                "heading": "The Challenge",
+                "body": "The original layout was closed and segmented, with limited natural light and no direct connection to the outdoors."
+              },
+              {
+                "heading": "Our Approach",
+                "body": "We reimagined the space with an open-plan layout, floor-to-ceiling sliding doors, and a dedicated garden deck to extend the living area."
+              }
+            ],
+            "highlights": [
+              "Created an open-plan living, dining & kitchen",
+              "Installed wide sliding glass doors",
+              "Used neutral, natural material palette",
+              "Designed a multi-purpose garden deck",
+              "Improved natural light and ventilation",
+              "Added custom storage solutions"
+            ],
+            "photos": [
+              {
+                "image": "/images/open.webp",
+                "imageAlt": "Open-plan living area"
+              },
+              {
+                "image": "/images/deck.webp",
+                "imageAlt": "Garden deck"
+              }
+            ]
+          }
+        }
+      },
+      "Reviews": {
+        "variants": {
+          "NexOilGasReviews1": {
+            "backgroundImage": "",
+            "backgroundAlt": "",
+            "eyebrow": "Testimonials",
+            "headingLine1": "What Our Clients Say",
+            "headingLine2": "About Us",
+            "sideText": "",
+            "featuredImage": "/images/quote.webp",
+            "featuredImageAlt": "",
+            "prevLabel": "Previous testimonial",
+            "nextLabel": "Next testimonial",
+            "items": [
+              {
+                "id": "rohan",
+                "rating": 5,
+                "quote": "The team understood our\nvision perfectly and delivered\na space that is both functional\nand beautiful. Truly a seamless\nexperience!",
+                "author": "Rohan Mehta",
+                "initials": "RM",
+                "role": "Homeowner",
+                "featured": false,
+                "image": "/images/rohan.webp",
+                "imageAlt": "Rohan Mehta"
+              },
+              {
+                "id": "anjali",
+                "rating": 5,
+                "quote": "Professional, creative, and\nhighly reliable. The design\nand execution quality\nexceeded our expectations\nat every step.",
+                "author": "Anjali Verma",
+                "initials": "AV",
+                "role": "Property Investor",
+                "featured": true,
+                "image": "/images/anjali.webp",
+                "imageAlt": "Anjali Verma"
+              },
+              {
+                "id": "vikram",
+                "rating": 5,
+                "quote": "From planning to final\nhandover, everything was\nwell-managed. We’re extremely\nhappy with the outcome and\nattention to detail.",
+                "author": "Vikram Sinha",
+                "initials": "VS",
+                "role": "Business Owner",
+                "featured": false,
+                "image": "/images/vikram.webp",
+                "imageAlt": "Vikram Sinha"
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "NexOilGasBlog1": {
+            "eyebrow": "Our Blogs",
+            "headingPart1": "Insights & Interior",
+            "headingPart2": "Design Ideas",
+            "sideDescription": "",
+            "viewAllText": "Blogs",
+            "viewAllHref": "/blog",
+            "readMoreText": "Read More",
+            "rows": 2,
+            "items": [
+              {
+                "slug": "bath",
+                "category": "Home Renovation",
+                "date": "November 12, 2026",
+                "readTime": "1 min Read",
+                "title": "Sustainable Materials For A Modern Home",
+                "excerpt": "",
+                "image": "/images/bath.webp",
+                "imageAlt": "Sustainable Materials For A Modern Home",
+                "href": "/blog-detail",
+                "paragraphs": []
+              },
+              {
+                "slug": "lighting",
+                "category": "Home Renovation",
+                "date": "November 12, 2026",
+                "readTime": "1 min Read",
+                "title": "Lighting Tips Every Interior Designer Recommends",
+                "excerpt": "",
+                "image": "/images/lighting.webp",
+                "imageAlt": "Lighting Tips Every Interior Designer Recommends",
+                "href": "/blog-detail",
+                "paragraphs": []
+              },
+              {
+                "slug": "kitchen",
+                "category": "Home Renovation",
+                "date": "November 12, 2026",
+                "readTime": "1 min Read",
+                "title": "Planning Your First\nRenovation: A\nStep-by-Step Guide",
+                "excerpt": "",
+                "image": "/images/kitchen.webp",
+                "imageAlt": "Planning Your First Renovation: A Step-by-Step Guide",
+                "href": "/blog-detail",
+                "paragraphs": []
+              },
+              {
+                "slug": "terrace",
+                "category": "Home Renovation",
+                "date": "November 12, 2026",
+                "readTime": "1 min Read",
+                "title": "Small Bathroom Ideas That Feel Spacious & Stylish",
+                "excerpt": "",
+                "image": "/images/terrace.webp",
+                "imageAlt": "Small Bathroom Ideas That Feel Spacious & Stylish",
+                "href": "/blog-detail",
+                "paragraphs": []
+              }
+            ]
+          }
+        }
+      },
+      "Article": {
+        "variants": {
+          "NexOilGasArticle1": {
+            "eyebrow": "Blog Details",
+            "headingLine1": "Simple Renovation Ideas",
+            "headingLine2": "To Make Your Home More Modern",
+            "date": "Nov 26, 2026",
+            "author": "By Admin",
+            "category": "Home Renovation",
+            "image": "/images/article.webp",
+            "imageAlt": "Modernized living area with a wood feature wall",
+            "paragraphs": [
+              "Modernizing your home doesn’t always mean a complete overhaul. With the right renovation ideas, you can create a fresh, stylish and more functional space that suits your lifestyle and adds long-term value to your property.",
+              "From smarter layouts to high-quality materials and contemporary finishes, even small updates can make a big difference in how your home looks and feels."
+            ],
+            "heading": "Smart & Stylish Renovation Ideas",
+            "intro": "Here are some practical renovation ideas to give your home a modern and timeless appeal:",
+            "tips": [
+              [
+                "Upgrade your interiors:",
+                "Use neutral tones, clean lines and modern lighting for a fresh, open look."
+              ],
+              [
+                "Improve space efficiency:",
+                "Rework layouts to create more functional and comfortable living areas."
+              ],
+              [
+                "Choose durable materials:",
+                "Opt for high-quality, long-lasting materials that look great and need less maintenance."
+              ],
+              [
+                "Add natural elements:",
+                "Incorporate wood, stone or indoor plants to bring warmth and balance into your home."
+              ]
+            ],
+            "conclusion": "A Modern Home That Works For You",
+            "body": "A well-planned renovation not only enhances the beauty of your home but also improves comfort, efficiency and everyday living. With thoughtful design and the right team, you can create a modern space that truly feels like home.",
+            "recentTitle": "Recent Blogs",
+            "recent": [
+              {
+                "title": "Top Interior Renovation Trends for Modern Homes",
+                "date": "Nov 20, 2026",
+                "image": "/images/recent1.webp",
+                "imageAlt": "Top Interior Renovation Trends for Modern Homes",
+                "href": "/blog-detail"
+              },
+              {
+                "title": "How to Plan a Successful Home Renovation",
+                "date": "Nov 15, 2026",
+                "image": "/images/recent2.webp",
+                "imageAlt": "How to Plan a Successful Home Renovation",
+                "href": "/blog-detail"
+              },
+              {
+                "title": "Balcony Renovation Ideas for a Relaxing Space",
+                "date": "Nov 08, 2026",
+                "image": "/images/recent3.webp",
+                "imageAlt": "Balcony Renovation Ideas for a Relaxing Space",
+                "href": "/blog-detail"
+              }
+            ]
+          }
+        }
+      },
+      "Mission": {
+        "variants": {
+          "NexOilGasMission1": {
+            "items": [
+              {
+                "eyebrow": "Our Mission",
+                "headingPart1": "Our",
+                "headingPart2": "Mission",
+                "description": "To deliver high-quality construction and architectural\nsolutions that are innovative, sustainable, and\nclient-focused, creating lasting value for people,\nbusinesses, and communities.",
+                "image": "/images/mission.webp",
+                "imageAlt": "Modern home surrounded by trees",
+                "items": [
+                  {
+                    "icon": "/images/layers.webp",
+                    "title": "Quality Construction"
+                  },
+                  {
+                    "icon": "/images/leaf.webp",
+                    "title": "Sustainable Solutions"
+                  },
+                  {
+                    "icon": "/images/users.webp",
+                    "title": "Client Satisfaction"
+                  }
+                ]
+              },
+              {
+                "eyebrow": "Our Vision",
+                "headingPart1": "Our",
+                "headingPart2": "Vision",
+                "description": "To be a leading and trusted construction and architecture company, known for design excellence, sustainable practices, and creating spaces that inspire and endure for generations.",
+                "image": "/images/vision.webp",
+                "imageAlt": "Contemporary home with full-height windows",
+                "items": [
+                  {
+                    "icon": "/images/trophy.webp",
+                    "title": "Industry Leadership"
+                  },
+                  {
+                    "icon": "/images/building.webp",
+                    "title": "Design Excellence"
+                  },
+                  {
+                    "icon": "/images/sprout.webp",
+                    "title": "Sustainable Growth"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "NexOilGasWhyChooseUs1": {
+            "eyebrow": "Why Choose Us",
+            "headingLine1": "The Right Partner for",
+            "headingLine2": "Your Construction & Architecture Needs",
+            "sideDescription": "We combine expertise, innovation, and a client-focused approach to deliver spaces that are functional, sustainable, and built to last.",
+            "image": "/images/expertise.webp",
+            "imageAlt": "Contemporary home at sunset",
+            "items": [
+              {
+                "icon": "/images/helmet.webp",
+                "title": "Industry\nExpertise",
+                "description": "A skilled team with deep industry knowledge."
+              },
+              {
+                "icon": "/images/layers.webp",
+                "title": "End-to-End\nSolutions",
+                "description": "From planning and design to construction and delivery."
+              },
+              {
+                "icon": "/images/leaf.webp",
+                "title": "Sustainable\nApproach",
+                "description": "Eco-friendly, efficient, and future-ready solutions."
+              },
+              {
+                "icon": "/images/award.webp",
+                "title": "Quality\nAssurance",
+                "description": "Commitment to high standards and long-lasting quality."
+              },
+              {
+                "icon": "/images/users.webp",
+                "title": "Client-Focused",
+                "description": "Transparent, collaborative, and tailored to your goals."
+              },
+              {
+                "icon": "/images/building.webp",
+                "title": "On-Time Delivery",
+                "description": "Efficient planning and execution to meet deadlines."
+              }
+            ],
+            "headingPart1": "Our",
+            "headingPart2": "Advantage",
+            "description": "A blend of creative design, technical excellence, and reliable execution that adds lasting value to every project.",
+            "stats": [
+              {
+                "icon": "/images/whychooseus-stats-1.webp",
+                "title": "500+",
+                "description": "Projects Completed"
+              },
+              {
+                "icon": "/images/whychooseus-stats-2.webp",
+                "title": "300+",
+                "description": "Happy Clients"
+              },
+              {
+                "icon": "/images/whychooseus-stats-3.webp",
+                "title": "15+",
+                "description": "Years of Experience"
+              }
+            ]
+          }
+        }
+      },
+      "Awards": {
+        "variants": {
+          "NexOilGasAwards1": {
+            "eyebrow": "Awards & Recognition",
+            "headingPart1": "Awards &",
+            "headingPart2": "Recognition",
+            "description": "Our commitment to excellence in construction and architecture has been consistently acknowledged by leading industry platforms.",
+            "image": "/images/trophyPhoto.webp",
+            "imageAlt": "Glass award with gold laurel wreath",
+            "featured": {
+              "eyebrow": "Featured Recognition",
+              "title": "Excellence in Architectural Design",
+              "description": "Honored for our innovative, sustainable, and people-centric architectural solutions.",
+              "date": "2026",
+              "category": "National Architecture Awards"
+            },
+            "subtitle": "Our",
+            "accent": "Achievements",
+            "items": [
+              {
+                "icon": "/images/company.webp",
+                "title": "Best Construction\nCompany",
+                "description": "For outstanding project delivery and quality standards.",
+                "date": "2025"
+              },
+              {
+                "icon": "/images/green.webp",
+                "title": "Sustainable\nBuilding Award",
+                "description": "Recognized for eco-friendly and green building practices.",
+                "date": "2024"
+              },
+              {
+                "icon": "/images/design.webp",
+                "title": "Design\nExcellence Award",
+                "description": "For creativity, functionality, and modern design solutions.",
+                "date": "2023"
+              },
+              {
+                "icon": "/images/choice.webp",
+                "title": "Client\nChoice Award",
+                "description": "A testament to our trusted client relationships.",
+                "date": "2022"
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "NexOilGasTeam1": {
+            "eyebrow": "Our Team",
+            "headingPart1": "Meet Our",
+            "headingPart2": "Expert Team",
+            "description": "A passionate team of professionals committed to delivering innovative, sustainable, and high-quality construction and architectural solutions.",
+            "backgroundImage": "/images/linework.webp",
+            "featured": {
+              "eyebrow": "Team Leadership",
+              "title": "Arjun Mehta",
+              "role": "Founder & Managing Director",
+              "description": "With a vision to create lasting spaces, Arjun leads the team with strategic insight, industry expertise, and a passion for innovation.",
+              "image": "/images/leader.webp",
+              "imageAlt": "Arjun Mehta",
+              "href": "/team-detail"
+            },
+            "subtitle": "Our Core",
+            "accent": "Team",
+            "items": [
+              {
+                "title": "Neha Kapoor",
+                "role": "Chief Architect",
+                "image": "/images/neha.webp",
+                "imageAlt": "Neha Kapoor",
+                "href": "/team-detail"
+              },
+              {
+                "title": "Rohit Sharma",
+                "role": "Project Manager",
+                "image": "/images/rohit.webp",
+                "imageAlt": "Rohit Sharma",
+                "href": "/team-detail"
+              },
+              {
+                "title": "Priya Desai",
+                "role": "Interior Design Head",
+                "image": "/images/priya.webp",
+                "imageAlt": "Priya Desai",
+                "href": "/team-detail"
+              },
+              {
+                "title": "Vikram Suri",
+                "role": "Site Operations Head",
+                "image": "/images/vikram-suri.webp",
+                "imageAlt": "Vikram Suri",
+                "href": "/team-detail"
+              }
+            ],
+            "stats": [
+              {
+                "icon": "/images/team-stats-1.webp",
+                "title": "50+",
+                "description": "Team Members"
+              },
+              {
+                "icon": "/images/team-stats-2.webp",
+                "title": "15+",
+                "description": "Domain Experts"
+              },
+              {
+                "icon": "/images/team-stats-3.webp",
+                "title": "10+",
+                "description": "Years of Collaboration"
+              },
+              {
+                "icon": "/images/team-stats-4.webp",
+                "title": "100+",
+                "description": "Projects Delivered"
+              }
+            ]
+          }
+        }
+      },
+      "TeamDetail": {
+        "variants": {
+          "NexOilGasTeamDetail1": {
+            "eyebrow": "Team Member",
+            "backHref": "/our-team",
+            "image": "/images/director.webp",
+            "imageAlt": "Arjun Mehta",
+            "description": "Arjun Mehta is the Founder & Managing Director of Constriva, with over 15 years of experience in construction and architecture. He leads the company with a vision to create sustainable, functional, and timeless spaces that add long-term value for clients and communities.",
+            "stats": [
+              {
+                "icon": "/images/teamdetail-stats-1.webp",
+                "title": "15+",
+                "description": "Years of Experience"
+              },
+              {
+                "icon": "/images/teamdetail-stats-2.webp",
+                "title": "200+",
+                "description": "Projects Delivered"
+              },
+              {
+                "icon": "/images/teamdetail-stats-3.webp",
+                "title": "50+",
+                "description": "Team Members"
+              },
+              {
+                "icon": "/images/teamdetail-stats-4.webp",
+                "title": "",
+                "description": "Industry Recognition"
+              }
+            ],
+            "headingPart1": "About",
+            "headingPart2": "Arjun",
+            "body": "A visionary leader and design-driven professional, Arjun\ncombines strategic thinking, technical expertise, and a\npassion for innovation to drive excellence across every\nproject. He believes in building spaces that are not only\naesthetically compelling but also environmentally\nresponsible and people-centric.",
+            "items": [
+              {
+                "icon": "/images/building.webp",
+                "title": "Specialization",
+                "description": "Architecture, Project Planning, Sustainable Design"
+              },
+              {
+                "icon": "/images/study.webp",
+                "title": "Education",
+                "description": "B.Arch (Architecture),\nSchool of Planning and Architecture"
+              },
+              {
+                "icon": "/images/idea.webp",
+                "title": "Expertise",
+                "description": "Strategic Leadership, Design Innovation, Project Delivery, and Sustainable Construction"
+              }
+            ],
+            "quote": "“My goal is to create spaces that inspire people, support communities, and stand the test of time.”",
+            "backgroundImage": "/images/quote-art.webp",
+            "quoteIcon": "/images/gold-quote.webp"
+          }
+        }
+      },
+      "Partners": {
+        "variants": {
+          "NexOilGasPartners1": {
+            "eyebrow": "Our Partners",
+            "headingPart1": "Our Trusted",
+            "headingPart2": "Partners",
+            "description": "We collaborate with leading brands and reliable partners to deliver high-quality materials, innovative solutions and exceptional renovation results.",
+            "backgroundImage": "/images/partnerBg.webp",
+            "items": [
+              {
+                "icon": "/images/medal.webp",
+                "title": "Quality & Reliability"
+              },
+              {
+                "icon": "/images/handshake.webp",
+                "title": "Long-Term Collaboration"
+              },
+              {
+                "icon": "/images/industry.webp",
+                "title": "Industry Expertise"
+              }
+            ],
+            "image": "/images/partnership.webp",
+            "imageAlt": "Bright lounge with timber cladding",
+            "label": "Our Partnership",
+            "title": "Building Better Spaces",
+            "accent": "Together",
+            "body": "Our partners share our commitment to quality, innovation and\ncustomer satisfaction. Together, we bring the best materials,\nsolutions and expertise to every renovation project."
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "NexOilGasGallery1": {
+            "eyebrow": "Our Gallery",
+            "headingPart1": "Explore A Collection Of Our",
+            "headingPart2": "Finest Renovations",
+            "groups": [
+              [
+                {
+                  "image": "/images/gallery-1.webp",
+                  "imageAlt": "Living room"
+                },
+                {
+                  "image": "/images/gallery-2.webp",
+                  "imageAlt": "Dining room"
+                },
+                {
+                  "image": "/images/gallery-3.webp",
+                  "imageAlt": "Conference room"
+                },
+                {
+                  "image": "/images/gallery-4.webp",
+                  "imageAlt": "Stairway"
+                },
+                {
+                  "image": "/images/gallery-5.webp",
+                  "imageAlt": "Bedroom"
+                },
+                {
+                  "image": "/images/gallery-6.webp",
+                  "imageAlt": "Dining space"
+                },
+                {
+                  "image": "/images/gallery-7.webp",
+                  "imageAlt": "Entryway"
+                },
+                {
+                  "image": "/images/gallery-8.webp",
+                  "imageAlt": "Open living room"
+                },
+                {
+                  "image": "/images/gallery-9.webp",
+                  "imageAlt": "Dressing room"
+                },
+                {
+                  "image": "/images/gallery-10.webp",
+                  "imageAlt": "Lounge"
+                },
+                {
+                  "image": "/images/gallery-11.webp",
+                  "imageAlt": "Garden view"
+                },
+                {
+                  "image": "/images/gallery-12.webp",
+                  "imageAlt": "Open hall"
+                }
+              ],
+              [
+                {
+                  "image": "/images/gallery-2.webp",
+                  "imageAlt": "Dining room"
+                },
+                {
+                  "image": "/images/gallery-6.webp",
+                  "imageAlt": "Dining space"
+                },
+                {
+                  "image": "/images/open.webp",
+                  "imageAlt": "Open living"
+                },
+                {
+                  "image": "/images/terrace.webp",
+                  "imageAlt": "Outdoor dining"
+                }
+              ],
+              [
+                {
+                  "image": "/images/bath.webp",
+                  "imageAlt": "Bathroom"
+                }
+              ],
+              [
+                {
+                  "image": "/images/gallery-5.webp",
+                  "imageAlt": "Bedroom"
+                },
+                {
+                  "image": "/images/gallery-9.webp",
+                  "imageAlt": "Dressing room"
+                }
+              ],
+              [
+                {
+                  "image": "/images/kitchen.webp",
+                  "imageAlt": "Kitchen"
+                },
+                {
+                  "image": "/images/island.webp",
+                  "imageAlt": "Kitchen island"
+                },
+                {
+                  "image": "/images/remodel.webp",
+                  "imageAlt": "Renovation"
+                }
+              ],
+              [
+                {
+                  "image": "/images/garden.webp",
+                  "imageAlt": "Garden"
+                },
+                {
+                  "image": "/images/pool.webp",
+                  "imageAlt": "Villa"
+                },
+                {
+                  "image": "/images/deck.webp",
+                  "imageAlt": "Garden deck"
+                },
+                {
+                  "image": "/images/recent3.webp",
+                  "imageAlt": "Balcony"
+                }
+              ]
+            ]
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "NexOilGasFAQ1": {
+            "backgroundImage": "",
+            "backgroundAlt": "",
+            "eyebrow": "Faqs",
+            "headingLine1": "Frequently Asked",
+            "headingLine2": "Questions",
+            "description": "Find answers to common questions about our renovation services, process, timelines and more.",
+            "ctaText": "Contact Us",
+            "ctaHref": "/contact-us",
+            "image": "/images/faq.webp",
+            "imageAlt": "Sunlit lounge with garden views",
+            "items": [
+              {
+                "id": 1,
+                "question": "What types of renovation services do you offer?",
+                "answer": "We offer a complete range of renovation services, including home makeovers, kitchen renovations, bathroom upgrades, bedroom remodeling, flooring, and balcony enhancements.",
+                "defaultOpen": true
+              },
+              {
+                "id": 2,
+                "question": "How long does a typical renovation take?",
+                "answer": "Get in touch with our team for expert advice, a detailed consultation and a customized renovation plan.",
+                "defaultOpen": false
+              },
+              {
+                "id": 3,
+                "question": "Do you help with design and planning?",
+                "answer": "From concept to completion, we deliver end-to-end construction and architectural solutions tailored to your needs.",
+                "defaultOpen": false
+              },
+              {
+                "id": 4,
+                "question": "Can you work within my budget?",
+                "answer": "Share your requirements with us and our team will get in touch with the right solution and a personalized quote.",
+                "defaultOpen": false
+              },
+              {
+                "id": 5,
+                "question": "Do I need to move out during the renovation?",
+                "answer": "Our team is here to guide you at every step.",
+                "defaultOpen": false
+              },
+              {
+                "id": 6,
+                "question": "Are your renovation services covered by a warranty?",
+                "answer": "Deliver a ready-to-use space with complete handover and reliable post-project support.",
+                "defaultOpen": false
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NexOilGasContact1": {
+            "backgroundImage": "/images/drawingBg.webp",
+            "backgroundAlt": "Architectural drawing",
+            "eyebrow": "Get in Touch",
+            "headingLine1": "Let’s Talk About Your",
+            "headingLine2": "Next",
+            "accent": "Renovation",
+            "description": "Have a project in mind? Get in touch with our team for expert advice, a detailed consultation and a customized renovation plan.",
+            "image": "/images/room.webp",
+            "imageAlt": "Modern living room",
+            "channels": [
+              {
+                "icon": "MapPin",
+                "title": "Our Address",
+                "linkText": "5609 E Sprague Ave, Spokane Valley, WA 99212, USA",
+                "href": "https://www.google.com/maps/search/?api=1&query=5609%20E%20Sprague%20Ave%2C%20Spokane%20Valley%2C%20WA%2099212%2C%20USA"
+              },
+              {
+                "icon": "Phone",
+                "title": "Call Us",
+                "linkText": "+(084) 456-0789",
+                "href": "tel:+0844560789"
+              },
+              {
+                "icon": "Mail",
+                "title": "Email Us",
+                "linkText": "support@example.com",
+                "href": "mailto:support@example.com"
+              }
+            ],
+            "form": {
+              "title": "Project Enquiry Form",
+              "firstNameLabel": "Full Name *",
+              "firstNamePlaceholder": "Your Name",
+              "lastNameLabel": "",
+              "lastNamePlaceholder": "",
+              "emailLabel": "Email Address *",
+              "emailPlaceholder": "support@example.com",
+              "phoneLabel": "Phone *",
+              "phonePlaceholder": "+(084) 456-0789",
+              "topicLabel": "Services *",
+              "topicPlaceholder": "Select a Service",
+              "topicOptions": [
+                "Architectural Design",
+                "Construction Services",
+                "Interior Design",
+                "Renovation & Remodeling",
+                "Landscape & Outdoor Design"
+              ],
+              "messageLabel": "Write Message *",
+              "messagePlaceholder": "Your message...",
+              "submitText": "Send Message",
+              "successMessage": "Your message is ready. Send it in your email app."
+            },
+            "map": "/images/map.webp",
+            "mapsButton": "Open in Maps"
+          }
+        }
+      },
+      "Enquiry": {
+        "variants": {
+          "NexOilGasEnquiry1": {
+            "eyebrow": "Enquire Now",
+            "headingPart1": "Enquire",
+            "headingPart2": "Now",
+            "description": "Share your requirements with us and our team will get in touch with the right solution and a personalized quote.",
+            "form": {
+              "title": "Project Enquiry Form",
+              "firstNameLabel": "Full Name *",
+              "firstNamePlaceholder": "Your Name",
+              "lastNameLabel": "",
+              "lastNamePlaceholder": "",
+              "emailLabel": "Email Address *",
+              "emailPlaceholder": "Your Email",
+              "phoneLabel": "Phone *",
+              "phonePlaceholder": "Your Phone Number",
+              "topicLabel": "Project Type *",
+              "topicPlaceholder": "Select Project Type",
+              "topicOptions": [
+                "Residential",
+                "Commercial",
+                "Institutional",
+                "Renovation & Remodeling"
+              ],
+              "messageLabel": "Project Details *",
+              "messagePlaceholder": "Tell us about your requirements...",
+              "submitText": "Submit Enquiry",
+              "successMessage": "Your message is ready. Send it in your email app.",
+              "locationLabel": "Project Location *",
+              "locationPlaceholder": "Enter Location",
+              "budgetLabel": "Estimated Budget",
+              "budgetPlaceholder": "Select Budget",
+              "budgetOptions": [
+                "$72,000"
+              ]
+            },
+            "items": [
+              {
+                "icon": "/images/response.webp",
+                "title": "Quick Response",
+                "description": "We get back to you promptly with relevant information."
+              },
+              {
+                "icon": "/images/guidance.webp",
+                "title": "Personalized Guidance",
+                "description": "Expert advice tailored to your project needs."
+              },
+              {
+                "icon": "/images/quotation.webp",
+                "title": "Transparent Quotation",
+                "description": "Receive a clear and detailed project estimate."
+              }
+            ]
+          }
+        }
+      },
+      "Legal": {
+        "variants": {
+          "NexOilGasLegal1": {
+            "privacyPolicy": {
+              "eyebrow": "Privacy Policy",
+              "headingPart1": "Privacy",
+              "headingPart2": "Policy",
+              "updatedAt": "",
+              "intro": "We are committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information when you use our website.",
+              "sections": [
+                {
+                  "heading": "Information We Collect",
+                  "body": "We may collect personal details such as your name, email, phone number and project requirements when you submit a form or contact us."
+                },
+                {
+                  "heading": "How We Use Your Information",
+                  "body": "Your information is used to respond to your enquiries, provide project details, share updates and improve our services."
+                },
+                {
+                  "heading": "Data Protection",
+                  "body": "We use appropriate security measures to protect your personal information from unauthorized access, alteration or misuse."
+                },
+                {
+                  "heading": "Sharing of Information",
+                  "body": "We do not sell, trade or rent your personal information. We may share it only with trusted service providers who help us operate our website or deliver our services."
+                },
+                {
+                  "heading": "Cookies",
+                  "body": "Our website may use cookies to enhance your browsing experience, analyze site traffic and improve functionality."
+                },
+                {
+                  "heading": "Your Choices",
+                  "body": "You can choose to disable cookies through your browser settings or contact us to update or remove your personal information."
+                },
+                {
+                  "heading": "Policy Updates",
+                  "body": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with the revised date."
+                }
+              ]
+            },
+            "termsAndConditions": {
+              "updatedAt": "",
+              "intro": "",
+              "sections": [],
+              "href": "/privacy-policy"
+            }
+          }
+        }
+      }
+    }
+  },
+  "resort": {
+    "routes": {
+      "/about-us.html": "/about-us",
+      "/mission-vision.html": "/mission-vision",
+      "/awards-recognition.html": "/awards-recognition",
+      "/why-choose-us.html": "/why-choose-us",
+      "/our-team.html": "/our-team",
+      "/team-detail.html": "/team-detail",
+      "/our-services.html": "/our-services",
+      "/services-detail.html": "/services-detail",
+      "/projects.html": "/projects",
+      "/projects-detail.html": "/projects-detail",
+      "/gallery.html": "/gallery",
+      "/testimonials.html": "/testimonials",
+      "/faq.html": "/faq",
+      "/blog.html": "/blog",
+      "/blog-detail.html": "/blog-detail",
+      "/partners.html": "/partners",
+      "/contact-us.html": "/contact-us",
+      "/privacy-policy.html": "/privacy-policy",
+      "/enquire-now.html": "/enquire-now",
+      "/home.html": "/",
+      "/home": "/",
+      "/about": "/about-us",
+      "/services": "/our-services",
+      "/faqs": "/faq",
+      "/contact": "/contact-us",
+      "/terms-and-conditions": "/privacy-policy",
+      "/disclaimer": "/privacy-policy",
+      "/img/logo.png": "/logo.png",
+      "/img/logo-w.png": "/logo-w.png",
+      "/index.html": "/reference"
+    },
+    "nav": {
+      "skip": "Skip to content",
+      "primary": "Primary",
+      "mobile": "Mobile",
+      "toggle": "Toggle navigation menu",
+      "breadcrumb": "Breadcrumb",
+      "close": "Close"
+    },
+    "labels": {
+      "menu": "Menu",
+      "gallery": "Gallery",
+      "draft": "Open email draft",
+      "draftHint": "Your message is ready. Send it in your email app.",
+      "stars": "stars",
+      "back": "Back to Team"
+    },
+    "banners": {},
+    "hero": {
+      "photos": [
+        {
+          "image": "/images/crane.webp",
+          "imageAlt": "Tower crane above a construction site at sunset"
+        },
+        {
+          "image": "/images/facade.webp",
+          "imageAlt": "Timber cladding and a glass balcony"
+        }
+      ]
+    },
+    "gallery": {
+      "categories": [
+        "Living Room Stories",
+        "Elegant Dining Spaces",
+        "Bathroom Bliss",
+        "Serene Bedrooms",
+        "Kitchen Renovations",
+        "Outdoor Spaces"
+      ],
+      "prev": "Previous photo",
+      "next": "Next photo"
+    },
+    "directory": [
+      {
+        "href": "/links.txt",
+        "name": "Refrence"
+      },
+      {
+        "href": "/img/logo.png",
+        "name": "Logo"
+      },
+      {
+        "href": "/img/logo-w.png",
+        "name": "Logo White"
+      },
+      {
+        "href": "/home.html",
+        "name": "Home"
+      },
+      {
+        "href": "/about-us.html",
+        "name": "About Us"
+      },
+      {
+        "href": "/mission-vision.html",
+        "name": "Mission & Vision"
+      },
+      {
+        "href": "/awards-recognition.html",
+        "name": "Awards & Recognition"
+      },
+      {
+        "href": "/why-choose-us.html",
+        "name": "Why Choose Us"
+      },
+      {
+        "href": "/our-team.html",
+        "name": "Our Team"
+      },
+      {
+        "href": "/team-detail.html",
+        "name": "Team Detail"
+      },
+      {
+        "href": "/our-services.html",
+        "name": "Our Services"
+      },
+      {
+        "href": "/services-detail.html",
+        "name": "Services Detail"
+      },
+      {
+        "href": "/projects.html",
+        "name": "Projects"
+      },
+      {
+        "href": "/projects-detail.html",
+        "name": "Projects Detail"
+      },
+      {
+        "href": "/gallery.html",
+        "name": "Gallery"
+      },
+      {
+        "href": "/testimonials.html",
+        "name": "Testimonials"
+      },
+      {
+        "href": "/faq.html",
+        "name": "FAQ"
+      },
+      {
+        "href": "/blog.html",
+        "name": "Blog"
+      },
+      {
+        "href": "/blog-detail.html",
+        "name": "Blog Detail"
+      },
+      {
+        "href": "/partners.html",
+        "name": "Partners"
+      },
+      {
+        "href": "/contact-us.html",
+        "name": "Contact Us"
+      },
+      {
+        "href": "/privacy-policy.html",
+        "name": "Privacy Policy"
+      },
+      {
+        "href": "/privacy-policy.html",
+        "name": "Terms & Conditions"
+      },
+      {
+        "href": "/privacy-policy.html",
+        "name": "Disclaimer"
+      },
+      {
+        "href": "/enquire-now.html",
+        "name": "Enquire Now"
+      }
+    ]
+  }
+}

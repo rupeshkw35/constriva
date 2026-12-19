@@ -1,0 +1,419 @@
+.faq {
+  padding: 7.5rem 1.7rem 6.4rem 1.25rem;
+}
+.faq .heading h2 {
+  font-size: 3.36rem;
+  margin-top: 1.45rem;
+}
+.faq .heading p,
+.enquiry .heading p {
+  font-size: 1.21rem;
+  max-width: 56rem;
+}
+.faq .split {
+  margin-top: 3.1rem;
+  gap: 2rem;
+  grid-template-columns: 26.8rem 1fr;
+}
+.faq .picture {
+  aspect-ratio: 268/329;
+  mix-blend-mode: multiply;
+}
+details {
+  border: 1px solid #e7d4c2;
+  border-radius: 0.6rem;
+  overflow: hidden;
+  background: #fff5;
+  margin-bottom: 0.65rem;
+}
+details[open] {
+  margin-bottom: 1.1rem;
+  background: #f8f1ec;
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.87rem 1.37rem;
+  font-size: 1.24rem;
+  font-weight: 680;
+  letter-spacing: -0.022em;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+details[open] summary {
+  background: #b78043;
+  color: white;
+}
+details:not([open]) svg + svg,
+details[open] svg:first-of-type {
+  display: none;
+}
+details p {
+  font-size: 1rem;
+  padding: 0.95rem 1.37rem;
+  animation: rise 0.3s;
+}
+.privacy {
+  padding: 5.2rem 8.45rem 4.4rem;
+}
+.privacy .heading h2 {
+  font-size: 4.26rem;
+}
+.privacy .heading p {
+  font-size: 1.34rem;
+  max-width: 53rem;
+  margin: 1.15rem auto 2.3rem;
+}
+.privacy article {
+  padding: 1.1rem 0 1.4rem;
+}
+.privacy article + article {
+  border-top: 0.09rem solid #ddd;
+}
+.privacy h3 {
+  font-size: 1.9rem;
+  margin-bottom: 0.4rem;
+}
+.privacy article p {
+  font-size: 1.3rem;
+  color: #373737;
+}
+.contact {
+  padding: 6.9rem 2.8rem 7.65rem;
+  background-position: top right;
+  background-repeat: no-repeat;
+  background-size: 34rem auto;
+}
+.contact .eyebrow {
+  flex-direction: column-reverse;
+  align-items: start;
+  gap: 0.45rem;
+  letter-spacing: 0;
+  font-size: 0.85rem;
+}
+.contact .eyebrow:after {
+  width: 10.5rem;
+}
+.contact h2 {
+  font-size: 3.52rem;
+  line-height: 1.17;
+  margin: 1.25rem 0;
+}
+.contact > p {
+  max-width: 40rem;
+  color: #6a6a6a;
+  font-size: 1.25rem;
+  font-weight: 550;
+}
+.channels {
+  margin: 2.25rem 0 3.4rem;
+  display: flex;
+  align-items: start;
+  font-size: 1.15rem;
+  color: #161616;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.channels a {
+  display: flex;
+  align-items: start;
+  gap: 1.05rem;
+  width: 19.8rem;
+  padding-right: 1.4rem;
+}
+.channels a + a {
+  border-left: 1px solid #c9bfb3;
+  padding-left: 2rem;
+  min-height: 5rem;
+  width: 18.3rem;
+}
+.channels small {
+  display: block;
+  color: #777;
+  font-size: 0.95rem;
+}
+.channels svg,
+.map p svg:first-child {
+  background: #f5ebdf;
+  color: #b87832;
+  border-radius: 50%;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0.42rem;
+}
+.contactGrid {
+  display: grid;
+  grid-template-columns: 32.8rem 1fr;
+  gap: 3.4rem;
+  align-items: start;
+}
+.contactGrid .picture {
+  aspect-ratio: 327/289;
+  border-radius: 0.3rem;
+  box-shadow: 0 0 0 0.4rem var(--paper);
+}
+.contactGrid {
+  position: relative;
+  isolation: isolate;
+}
+.contactGrid:before,
+.contactGrid:after {
+  content: "";
+  position: absolute;
+  width: 6.6rem;
+  height: 6rem;
+  z-index: -1;
+  border-radius: 0.3rem;
+  border: 0.42rem solid #be7d2f;
+}
+.contactGrid:before {
+  left: -0.85rem;
+  top: -0.85rem;
+  border-right: none;
+  border-bottom: none;
+}
+.contactGrid:after {
+  left: 26.9rem;
+  top: 23.9rem;
+  border-left: none;
+  border-top: none;
+}
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.48rem 1.6rem;
+  color: #101010;
+  font-weight: 700;
+}
+form input,
+form select,
+form textarea {
+  display: block;
+  margin-top: 0.42rem;
+  height: 3rem;
+  width: 100%;
+  border: 1px solid #d4d4d4;
+  background: white;
+  color: #353535;
+  border-radius: 0.27rem;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.97rem;
+  font-weight: 500;
+}
+form textarea {
+  resize: vertical;
+  min-height: 7.5rem;
+}
+form .message,
+form p {
+  grid-column: 1/-1;
+}
+form button {
+  justify-self: start;
+  font-size: 1.14rem;
+  line-height: 1.2;
+}
+form p {
+  font-weight: 520;
+}
+form a {
+  text-decoration: underline;
+}
+.map {
+  aspect-ratio: 724/300;
+  margin: 4.2rem -1rem 0;
+  background: center/cover;
+  border-radius: 0.3rem;
+  padding: 1rem;
+}
+.map > div {
+  width: 17rem;
+  background: white;
+  padding: 1.25rem 1.4rem;
+  border-radius: 0.55rem;
+  box-shadow: 0 0.4rem 1.8rem #2f27122b;
+}
+.map p {
+  display: flex;
+  align-items: start;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 530;
+}
+.map p svg:first-child {
+  width: 2rem;
+  height: 2rem;
+  padding: 0.2rem;
+}
+.map .button {
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+  padding: 0.7rem 1rem;
+}
+.enquiry {
+  padding: 10.4rem 8.5rem 12rem;
+}
+.enquiry .heading .eyebrow {
+  font-size: 1.32rem;
+}
+.enquiry .heading h2 {
+  margin-top: 1.05rem;
+}
+.enquiry .heading p {
+  max-width: 47rem;
+}
+.formPanel {
+  margin-top: 2.9rem;
+  padding: 1.55rem 2.4rem 1.8rem;
+  border: 0.08rem solid #e4dcd5;
+  border-radius: 0.65rem;
+}
+.formPanel h3 {
+  font-size: 1.98rem;
+  gap: 2.25rem;
+  margin-bottom: 1.75rem;
+}
+.formPanel form {
+  gap: 1.25rem 2.65rem;
+}
+.formPanel input,
+.formPanel select {
+  height: 2.65rem;
+}
+.formPanel textarea {
+  min-height: 6.45rem;
+}
+.enquiry .features {
+  margin-top: 4.7rem;
+  gap: 1.4rem;
+}
+.enquiry .features > div {
+  align-items: start;
+  gap: 1.05rem;
+}
+.enquiry .features > div + div {
+  padding-left: 1.8rem;
+  border-color: #e3d9d0;
+}
+.enquiry .features strong {
+  font-size: 1.25rem;
+}
+.enquiry .features p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.enquiry .features .icon {
+  height: 3.1rem;
+  width: 3.3rem;
+}
+@media (max-width: 760px) {
+  .faq,
+  .privacy,
+  .contact,
+  .enquiry {
+    padding: 3.6rem 5%;
+  }
+  .classic .heading h2,
+  .contact h2 {
+    font-size: 7.3vw;
+  }
+  .classic .heading .eyebrow {
+    font-size: 0.87rem;
+  }
+  .classic .heading p,
+  .privacy article p,
+  .contact > p {
+    font-size: 1.05rem;
+    line-height: 1.55;
+  }
+  .faq .split,
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+  .faq .picture {
+    width: min(86%, 25rem);
+    margin: auto;
+  }
+  summary {
+    font-size: 1.06rem;
+    gap: 0.85rem;
+    padding: 1rem;
+  }
+  .privacy h3,
+  .formPanel h3 {
+    font-size: 1.42rem;
+  }
+  .formPanel {
+    padding: 1.35rem;
+    margin-top: 2rem;
+  }
+  .formPanel h3:after {
+    display: none;
+  }
+  form,
+  .formPanel form {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  form input,
+  form select,
+  form textarea,
+  .formPanel input,
+  .formPanel select {
+    height: 3.3rem;
+    font-size: 16px;
+  }
+  .enquiry .features,
+  .channels {
+    display: grid;
+    gap: 1.45rem;
+    margin: 2.5rem 0 0;
+  }
+  .enquiry .features > div + div,
+  .channels a + a,
+  .channels a {
+    padding: 0;
+    border: 0;
+    width: auto;
+    min-height: 0;
+  }
+  .enquiry .features > div {
+    align-items: center;
+  }
+  .contact {
+    background-size: 50% auto;
+  }
+  .contactGrid {
+    margin-top: 2.5rem;
+    gap: 2rem;
+  }
+  .contactGrid:after,
+  .contactGrid:before {
+    display: none;
+  }
+  .contactGrid .picture {
+    box-shadow: none;
+    aspect-ratio: 1.45;
+  }
+  .map {
+    height: 23rem;
+    aspect-ratio: auto;
+    margin: 2rem 0 0;
+    background-position: 50% 35%;
+    padding: 0.75rem;
+  }
+  .map > div {
+    max-width: 14rem;
+    padding: 0.8rem;
+  }
+  .map p {
+    font-size: 0.85rem;
+  }
+  .map .button {
+    margin-top: 0.65rem;
+    font-size: 0.8rem;
+    padding: 0.5rem 0.85rem;
+  }
+}
