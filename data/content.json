@@ -943,7 +943,7 @@
                 "image": "/images/construction.webp",
                 "imageAlt": "Construction Services",
                 "icon": "/images/construction-icon.webp",
-                "featuredImage": "/images/site.webp",
+                "featuredImage": "/images/expertise.webp",
                 "href": "/services-detail"
               },
               {
@@ -952,7 +952,7 @@
                 "image": "/images/remodeling.webp",
                 "imageAlt": "Renovation & Remodeling",
                 "icon": "/images/helmet-icon.webp",
-                "featuredImage": "/images/lounge.webp",
+                "featuredImage": "/images/faq.webp",
                 "href": "/services-detail"
               },
               {
@@ -961,7 +961,7 @@
                 "image": "/images/fit-out.webp",
                 "imageAlt": "Interior Fit-Out",
                 "icon": "/images/interior-icon.webp",
-                "featuredImage": "/images/living.webp",
+                "featuredImage": "/images/vision.webp",
                 "href": "/services-detail"
               },
               {
@@ -970,7 +970,7 @@
                 "image": "/images/management.webp",
                 "imageAlt": "Project Management",
                 "icon": "/images/project-icon.webp",
-                "featuredImage": "/images/builders.webp",
+                "featuredImage": "/images/story.webp",
                 "href": "/services-detail"
               },
               {
@@ -979,7 +979,7 @@
                 "image": "/images/sustainable.webp",
                 "imageAlt": "Sustainable Building",
                 "icon": "/images/leaf-icon.webp",
-                "featuredImage": "/images/garden.webp",
+                "featuredImage": "/images/mission.webp",
                 "href": "/services-detail"
               }
             ]

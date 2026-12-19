@@ -44,6 +44,7 @@ export default function Showcase() {
           <div className="showMedia">
             <Picture
               key={current}
+              eager
               photo={{
                 image: showcase.items[current].featuredImage,
                 imageAlt: showcase.items[current].imageAlt,

@@ -257,7 +257,7 @@
     gap: 1.0704rem;
   }
   .showMedia {
-    height: 56.0563rem;
+    height: min(30rem, 58vh);
   }
   .showMedia > div {
     padding: 4rem 2.8732rem 2.4789rem;

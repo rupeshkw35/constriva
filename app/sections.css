@@ -281,14 +281,14 @@
 @media (min-width: 761px) {
   .showGrid > div:first-child {
     position: sticky;
-    top: 1rem;
+    top: 7.5rem;
     align-self: start;
   }
 }
 .showMedia {
   position: relative;
   z-index: 1;
-  height: min(56rem, 96vh);
+  height: min(30rem, 58vh);
   background: #202514;
   color: white;
 }
@@ -1174,7 +1174,7 @@ body:has(dialog[open]) {
 }
 .catalog > div:first-child {
   position: sticky;
-  top: 2.2rem;
+  top: 7.7rem;
   align-self: start;
   padding-top: 0.7rem;
 }
@@ -1193,7 +1193,7 @@ body:has(dialog[open]) {
 }
 .catalog a {
   display: block;
-  scroll-margin-top: 2rem;
+  scroll-margin-top: 7.5rem;
 }
 .catalog a + a {
   margin-top: 3.1rem;
@@ -1289,7 +1289,7 @@ body:has(dialog[open]) {
 .projectDetail aside,
 .article aside {
   position: sticky;
-  top: 1.5rem;
+  top: 7.5rem;
 }
 .serviceDetail nav a {
   display: flex;
