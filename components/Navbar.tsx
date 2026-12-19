@@ -9,11 +9,22 @@ import styles from "./Navbar.module.css";
 
 export default function Navbar() {
   const pathname = usePathname();
+  const current = route(pathname);
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState("");
   function close() {
     setOpen(false);
     setExpanded("");
+  }
+  function isItemActive(href: string, children: { href: string }[]) {
+    if (href === "/") return current === "/";
+    if (current === href) return true;
+    if (children.some((child) => route(child.href.split("#")[0]) === current)) return true;
+    if (href === "/our-services" && current === "/services-detail") return true;
+    if (href === "/projects" && current === "/projects-detail") return true;
+    if (href === "/blog" && current === "/blog-detail") return true;
+    if (href === "/about-us" && current === "/team-detail") return true;
+    return false;
   }
   return (
     <header
@@ -36,8 +47,9 @@ export default function Navbar() {
         />
       </Link>
       <nav className={styles.nav} aria-label={nav.primary} data-open={open}>
-        {header.links.map(({ name, href, children, active }, i) => {
+        {header.links.map(({ name, href, children }, i) => {
           const links = children ?? [];
+          const isActive = isItemActive(href, links);
           return (
             <div
               key={href}
@@ -50,8 +62,8 @@ export default function Navbar() {
               }}
             >
               <Link
-                data-highlight={active}
-                aria-current={route(pathname) === href ? "page" : undefined}
+                data-highlight={isActive}
+                aria-current={current === href ? "page" : undefined}
                 href={href}
                 onClick={close}
               >

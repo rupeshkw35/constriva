@@ -15,7 +15,13 @@ export default function Footer() {
             {footer.social.map((s) => {
               const icon = <Image width={45} height={45} src={s.icon} alt={s.name} key={s.name} />;
               return s.href ? (
-                <a key={s.name} href={s.href}>
+                <a
+                  key={s.name}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={s.name}
+                >
                   {icon}
                 </a>
               ) : (
@@ -36,7 +42,19 @@ export default function Footer() {
           </div>
         ))}
       </div>
-      <div className="copyright">{footer.bottomBar.copyright}</div>
+      <div className="copyright">
+        <span>{footer.bottomBar.copyright}</span>
+        <span className="poweredBy">
+          {footer.bottomBar.poweredBy.text}{" "}
+          <a
+            href={footer.bottomBar.poweredBy.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {footer.bottomBar.poweredBy.name}
+          </a>
+        </span>
+      </div>
     </footer>
   );
 }

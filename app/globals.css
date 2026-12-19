@@ -396,6 +396,20 @@ footer {
 .copyright:after {
   background: #c39c5d;
   flex: 1;
+  order: 1;
+}
+.poweredBy {
+  order: 2;
+  white-space: nowrap;
+}
+.poweredBy a {
+  color: #deb972;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  transition: color 0.2s;
+}
+.poweredBy a:hover {
+  color: white;
 }
 .rise {
   animation-name: rise;
@@ -522,7 +536,13 @@ footer {
   }
   .copyright {
     font-size: 0.85rem;
-    padding: 0 5%;
+    padding: 1rem 5%;
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+  }
+  .copyright:after {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {
