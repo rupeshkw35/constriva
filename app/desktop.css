@@ -76,7 +76,7 @@
   .footerGrid > div:nth-child(2) {
     padding-left: 2.1408rem;
   }
-  .footerGrid > div:first-child a img {
+  .footerGrid > div:first-child > a img {
     width: 17.0704rem;
   }
   .footerGrid p {
